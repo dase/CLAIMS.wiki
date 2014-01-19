@@ -132,7 +132,7 @@ claims是master-slaves架构的分布式内存OLAP分析系统，对于claims开
 
 eclipse中配置环境以及编译代码：
 
-打开eclipse，从github将https://github.com/wangli1426/Claims拉取项目，右击属性-》C/C++构建-》设置-》gcc-c++ compiler-》包含-》
+打开eclipse，从github将https://github.com/wangli1426/Claims 拉取项目，右击属性-》C/C++构建-》设置-》gcc-c++ compiler-》包含-》
 
 将theron和hdfs的include文件的路径加进去，如图：
 
