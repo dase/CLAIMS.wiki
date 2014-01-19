@@ -25,11 +25,12 @@ claims是master-slaves架构的分布式内存OLAP分析系统，对于claims开
 [NewHadoop@casa~]$ssh imdb@10.11.1.199
 
 [imdb@s99 repo]$ scp hadoop-1.0.3.tar.gz NewHadoop@10.11.1.174:/home/NewHadoop/hadoop/
+
 [imdb@s99 repo]$ scp jdk-7u45-linux-x64.tar.gz NewHadoop@10.11.1.174:/home/NewHadoop/java/
 
 配置hdfs和java1.7，也就是解压就行。命令如下：
 
- [NewHadoop@casa~]$cd /home/NewHadoop/java
+[NewHadoop@casa~]$cd /home/NewHadoop/java
 
 [NewHadoop@casa~]$tar zxvf jdk-7u45-linux-x64.tar.gz
 
@@ -60,8 +61,11 @@ claims是master-slaves架构的分布式内存OLAP分析系统，对于claims开
 回到imdb@10.11.1.199:/home/imdb/repo中，然后依次将包拷到你的机器上安装
 
 [imdb@s99 repo]$ scp boost_1_53_0.tar.gz NewHadoop@10.11.1.174:/home/imdb/tools
+
 [imdb@s99 repo]$ scp libxs-1.2.0.tar.gz NewHadoop@10.11.1.174:/home/imdb/tools
+
 [imdb@s99 repo]$ scp libconfig-1.4.9.tar NewHadoop@10.11.1.174:/home/imdb/tools
+
 [imdb@s99 repo]$ scp Theron-5.01.01.zip NewHadoop@10.11.1.174:/home/imdb/tools
 
 下面我们回到你的本机imdb@casa，依次安装各个第三方包并且配置各自的环境。
