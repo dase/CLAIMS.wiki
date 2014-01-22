@@ -147,3 +147,17 @@ eclipse中配置环境以及编译代码：
 如果编译成功，你将可以得到编译产生的可执行二进制文件，如果你要提交代码运行项目，首先要配置cssh，然后你可以分布式调试代码，或者运行系统。
 
 配置cssh请google“安装配置cssh”
+
+FQA:
+1.程序运行时提示: error while loading shared libraries: libboost_serialization.so.1.53.0: cannot open shared object file: No such file or directory.
+出现这一问题的原因是运行程序的机器没有制定包含有libboost_serialization.so.1.53.0.so的路径。解决方案，创建文件imdb.conf,输入相应的路径。
+>> sudo vi etc/ld.so.conf.d/imdb.conf
+在文件里插入路径 /home/supports/boost_1_53_0/stage/lib
+>> sudo ldconfig
+
+2.程序运行时提示：deeor while loading shared libraries: libjvm.so: cannot open shared object file: No such file or directory.
+这个问题解决方案与1相同，加入libjvm.so的路径即可
+
+3. 运行时 Theron报错 "Check network is enable...."
+出现这一问题的主要原因是：Theron没法通过制定的ip和port连接目标endpoint。如果是在集群上运行出现这一错误，要主看查看自己程序运行时的配置文件路径中的端口段是否与别人重复。此外，还需要排除自己没有未关闭的Claims程序（未关闭的话，会占用端口）。防火墙未关闭也是一个潜在的原因。
+
