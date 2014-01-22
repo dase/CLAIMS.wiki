@@ -6,7 +6,7 @@ Claims实例在运行需要指定IP，在配置文件config中制定，此文件
 
 **2. 端口范围**
 
-Claims实例在运行需要指定port，在配置文件config中制定，此文件位于/home/imdb/*/coor.conf
+Claims实例在运行需要指定port，在配置文件config中制定，此文件位于/home/imdb/*/config
 
 **3. Coordinate的ip和端口**
 
