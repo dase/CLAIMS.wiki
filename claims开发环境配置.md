@@ -148,11 +148,14 @@ eclipse中配置环境以及编译代码：
 
 配置cssh请google“安装配置cssh”
 
-FQA:
+**FQA:**
+
 1.程序运行时提示: error while loading shared libraries: libboost_serialization.so.1.53.0: cannot open shared object file: No such file or directory.
 出现这一问题的原因是运行程序的机器没有制定包含有libboost_serialization.so.1.53.0.so的路径。解决方案，创建文件imdb.conf,输入相应的路径。
+
 >> sudo vi etc/ld.so.conf.d/imdb.conf
 在文件里插入路径 /home/supports/boost_1_53_0/stage/lib
+
 >> sudo ldconfig
 
 2.程序运行时提示：deeor while loading shared libraries: libjvm.so: cannot open shared object file: No such file or directory.
