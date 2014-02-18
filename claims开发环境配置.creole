@@ -25,6 +25,7 @@ claims是master-slaves架构的分布式内存OLAP分析系统，对于claims开
 [NewHadoop@casa~]$ssh imdb@10.11.1.199
 
 [imdb@s99 repo]$ scp hadoop-1.0.3.tar.gz NewHadoop@10.11.1.174:/home/NewHadoop/hadoop/
+
 note: 将10.11.1.174改为你自己的机器IP地址，以下同理
 
 [imdb@s99 repo]$ scp jdk-7u45-linux-x64.tar.gz NewHadoop@10.11.1.174:/home/NewHadoop/java/
