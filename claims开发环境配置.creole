@@ -142,9 +142,15 @@ eclipse中配置环境以及编译代码：
 
 将theron和hdfs的include文件的路径加进去，如图：
 
+https://github.com/egraldlo/Claims/blob/master/doc/include.jpg
+
 点击gcc-c++ linker-》库，如图：
 
+https://github.com/egraldlo/Claims/blob/master/doc/so.jpg
+
 点击gcc-c++ linker-》杂项，如图：
+
+https://github.com/egraldlo/Claims/blob/master/doc/a.jpg
 
 如果编译成功，你将可以得到编译产生的可执行二进制文件，如果你要提交代码运行项目，首先要配置cssh，然后你可以分布式调试代码，或者运行系统。
 
