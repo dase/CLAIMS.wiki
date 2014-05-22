@@ -11,7 +11,8 @@ You can either download it from https://code.google.com/p/googletest/downloads/l
 
 ### 3. Build
 The aim of build is to create libgtest.a.
-```[~]$ cd gtest-1.7.0
+```
+[~]$ cd gtest-1.7.0
 [wangli@Robert gtest-1.7.0]$  g++ -isystem include -I./       -pthread -c src/gtest-all.cc
 [wangli@Robert gtest-1.7.0]$ ar -rv libgtest.a gtest-all.o
 ```
