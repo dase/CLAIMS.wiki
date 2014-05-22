@@ -14,7 +14,7 @@ claims是master-slaves架构的分布式内存OLAP分析系统，对于claims开
 [root@casa~]$passwd NewHadoop
 ```
 现在我们用到的所有的第三方包我都放在了imdb@10.11.1.199:/home/imdb/repo中，imdb@10.11.1.199:/home/imdb/repo中的东西拷贝到你的机器上，然后在NewHadoop用户下新建java和hadoop目录
-
+```
 [root@casa~]$su NewHadoop
 
 [NewHadoop@casa~]$mkdir java
@@ -24,7 +24,7 @@ claims是master-slaves架构的分布式内存OLAP分析系统，对于claims开
 [NewHadoop@casa~]$ssh imdb@10.11.1.199
 
 [imdb@s99 repo]$ scp hadoop-1.0.3.tar.gz NewHadoop@10.11.1.174:/home/NewHadoop/hadoop/
-
+```
 note: 将10.11.1.174改为你自己的机器IP地址，以下同理
 
 [imdb@s99 repo]$ scp jdk-7u45-linux-x64.tar.gz NewHadoop@10.11.1.174:/home/NewHadoop/java/
