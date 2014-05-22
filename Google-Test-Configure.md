@@ -19,4 +19,5 @@ The aim of build is to create libgtest.a.
 ### 4. Configure the settings of your eclipse
 
 add include :  /home/imdb/supports/gtest-1.7.0/include
+
 add /home/imdb/supports/gtest-1.7.0/libgtest.a into "GCC C++ Linker-->Miscellaneous-->Other object"
