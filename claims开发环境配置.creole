@@ -11,7 +11,6 @@ claims是master-slaves架构的分布式内存OLAP分析系统，对于claims开
 由于集群环境下其他组要使用hadoop的影响，hadoop安装在NewHadoop用户下，claims的测试也是基于NewHadoop的hdfs。所以在本机上开发，为了与集群环境保持一致，新建用户NewHadoop：
 ```terminal
 [root@casa~]$useradd NewHadoop
-
 [root@casa~]$passwd NewHadoop
 ```
 现在我们用到的所有的第三方包我都放在了imdb@10.11.1.199:/home/imdb/repo中，imdb@10.11.1.199:/home/imdb/repo中的东西拷贝到你的机器上，然后在NewHadoop用户下新建java和hadoop目录
