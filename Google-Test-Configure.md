@@ -8,9 +8,14 @@ You can either download it from https://code.google.com/p/googletest/downloads/l
 ### 2. Decompress gtest-1.7.0.zip
 ```[~]$ unzip gtest-1.7.0.zip```
 
+
 ### 3. Build
 The aim of build is to create libgtest.a.
-```[~]$ cd gtest-1.7.0```
-```[~]$ ./configure```
-```[~]$ make```
+```[~]$ cd gtest-1.7.0
+[wangli@Robert gtest-1.7.0]$  g++ -isystem include -I./       -pthread -c src/gtest-all.cc
+[wangli@Robert gtest-1.7.0]$ ar -rv libgtest.a gtest-all.o
 ```
+### 4. Configure the settings of your eclipse
+
+add include :  /home/imdb/supports/gtest-1.7.0/include
+add /home/imdb/supports/gtest-1.7.0/libgtest.a into "GCC C++ Linker-->Miscellaneous-->Other object"
