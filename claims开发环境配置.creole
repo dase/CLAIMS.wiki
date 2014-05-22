@@ -9,7 +9,7 @@ Claims开发环境配置：
 claims是master-slaves架构的分布式内存OLAP分析系统，对于claims开发环境，与其底层采用的文件系统HDFS、线程并发库theron、socket库libxs、配置文件解析库libconfig++和序列化库boost_serialization库都存在依赖关系。
 
 由于集群环境下其他组要使用hadoop的影响，hadoop安装在NewHadoop用户下，claims的测试也是基于NewHadoop的hdfs。所以在本机上开发，为了与集群环境保持一致，新建用户NewHadoop：
-```shell
+```
 [root@casa~]$useradd NewHadoop
 [root@casa~]$passwd NewHadoop
 ```
