@@ -11,11 +11,27 @@ $mkdir build
 $cd build
 $../contrib/download_prerequisites
 $../configure --enable-languages=c,c++ --disable-multilib
-$make -j8
+$make -j4
 $sudo make install
-$/usr/sbin/update-alternatives --install  /usr/bin/gcc gcc /usr/local/bin/x86_64-unknown-linux-gnu-gcc-4.8.1 40
-$/usr/sbin/update-alternatives --install /usr/bin/g++ g++ /usr/local/bin/g++ 40
+$sudo /usr/sbin/update-alternatives --install  /usr/bin/gcc gcc /usr/local/bin/x86_64-unknown-linux-gnu-gcc-4.8.1 40
+$sudo /usr/sbin/update-alternatives --install /usr/bin/g++ g++ /usr/local/bin/g++ 40
+$sudo cp /usr/local/lib64/libstdc++.so.6.0.18 /usr/lib64/
+$sudo ln -sf /usr/lib64/libstdc++.so.6.0.18 /usr/lib64/libstdc++.so.6
+$sudo ldconfig
 ```
 
 #### 2. Install llvm
+```
+$svn co http://llvm.org/svn/llvm-project/llvm/trunk llvm
+$cd llvm/tools
+$svn co http://llvm.org/svn/llvm-project/cfe/trunk clang
+$cd ..
+$cd projects
+$svn co http://llvm.org/svn/llvm-project/compiler-rt/trunk compiler-rt
+$cd ..
+$make build
+$cd build
+$../configure
+$make -j4
+$sudo make install
 ```
