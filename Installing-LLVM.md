@@ -19,6 +19,9 @@ $sudo cp /usr/local/lib64/libstdc++.so.6.0.18 /usr/lib64/
 $sudo ln -sf /usr/lib64/libstdc++.so.6.0.18 /usr/lib64/libstdc++.so.6
 $sudo ldconfig
 ```
+You may also need to update your gdb to version 7.6.
+download  http://ftp.gnu.org/gnu/gdb/
+following standard steps: download -> decompress -> ./configure--> make --> sudo make install
 
 #### 2. Install llvm
 ```
