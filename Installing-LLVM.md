@@ -19,6 +19,15 @@ $sudo cp /usr/local/lib64/libstdc++.so.6.0.18 /usr/lib64/
 $sudo ln -sf /usr/lib64/libstdc++.so.6.0.18 /usr/lib64/libstdc++.so.6
 $sudo ldconfig
 ```
+An alternative way to install gcc under version of 4.7.1 is to use devtoolsets.
+```
+$ sudo wget http://people.centos.org/tru/devtools-1.1/devtools-1.1.repo -P /etc/yum.repos.d
+$ sudo sh -c 'echo "enabled=1" >> /etc/yum.repos.d/devtools-1.1.repo'
+$ sudo yum install devtoolset-1.1 
+$ scl enable devtoolset-1.1 bash
+```
+
+
 You may also need to update your gdb to version 7.6.
 download  http://ftp.gnu.org/gnu/gdb/
 following standard steps: download -> decompress -> ./configure--> make --> sudo make install
