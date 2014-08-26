@@ -1,3 +1,6 @@
+c++ 2011 and llvm require gcc version later than 4.7.
+
+
 Updating gcc directly usually causes nightmare. 
 
 An alternative way to install gcc under version of 4.7.1 is to use devtoolsets 1.1. By using devtoolsets, you can freely switch the gcc version between 4.7 and the original version.
