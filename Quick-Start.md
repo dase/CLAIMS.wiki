@@ -96,4 +96,90 @@ and set it in ~/.bashrc as follows:
 
 ##4. Run the first query
 
+
 ##5. Appendix
+### 5.0 ~/.bashrc file under claims user
+you can refer to this file.
+```
+# .bashrc
+# Source global definitions
+if [ -f /etc/bashrc ]; then
+	. /etc/bashrc
+Fi
+ 
+# User specific aliases and functions
+#set java
+export JAVA_HOME=/home/claims/java/jdk1.7.0_45
+export PATH=$JAVA_HOME/bin:$JRE_HOME/bin:$PATH
+export JRE_HOME=/home/claims/java/jdk1.7.0_45/jre
+export CLASSPATH=.:$JAVA_HOME/lib:$JRE_HOME/lib:$CLASSPATH
+#set hadoop
+export HADOOP_HOME=/home/claims/hadoop/hadoop-1.0.3
+export PATH=$HADOOP_HOME/bin:$PATH
+export CLASSPATH=$HADOOP_HOME/lib/:$CLASSPATH
+ 
+#set THERON
+export THERON_HOME=/home/claims/supports/Theron-5.01.01
+ 
+#set gtest
+export GTEST_HOME=/home/claims/supports/gtest-1.7.0
+ 
+#set BOOST
+export BOOST_HOME=/home/claims/supports/boost_1_53_0
+ 
+#set so
+export LD_LIBRARY_PATH= $HADOOP_HOME/c++/Linux-amd64-64/lib: $BOOST_HOME/stage/lib:$JAVA_HOME/jre/lib/amd64/server:/usr/local/lib
+ 
+#set claims
+export CLAIMS_HOME=/home/claims/claims/Claims/
+export PATH=$CLAIMS_HOME/install/bin/:$PATH
+ 
+#set classpath
+for i in $HADOOP_HOME/*.jar
+do
+    CLASSPATH=$CLASSPATH:$i
+done
+for i in $HADOOP_HOME/lib/*.jar
+do
+     CLASSPATH=$CLASSPATH:$i
+done
+```
+
+### 5.1 config file
+```
+#local IP address
+ip = "10.11.1.195";
+ 
+#port range
+PortManager:
+{
+    start = 19000;
+    end   = 19500;
+}
+ 
+#IP address and port in master node
+coordinator:
+{
+    ip="10.11.1.195"
+    port="11001"
+}
+ 
+#data dir in hdfs
+data="/home/claims/data/"
+ 
+#master node of hdfs
+hdfs_master_ip="10.11.1.190"
+ 
+#master node port of hdfs
+hdfs_master_port=9000
+ 
+#max parallelism degree of single machine 
+max_degree_of_parallelism=1
+ 
+#initial parallelism degree of single machine
+initial_degree_of_parallelism=1
+ 
+expander_adaptivity_check_frequency=1000
+ 
+enable_expander_adaptivity=0
+```
