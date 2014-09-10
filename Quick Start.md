@@ -12,8 +12,9 @@ node3(10.11.1.192)
 in each of the three nodes:
 
 ```
-useradd claims(under root)
-passwd claims(under root)
+[claims@node1 /]$useradd claims
+[claims@node1 /]$passwd claims
+
 ```
 ##1. Install hadoop
 
