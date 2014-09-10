@@ -75,6 +75,24 @@ Move the gtest into supports/ dir, and set it in ~/.bashrc as follows:
 ```
 
 ##3. Install claims
+### 3.0 configure the config file
+copy config.template to config. and configure the config file according to your machine.
+
+### 3.1 install claims
+enter the main dir of claims, and do the following steps:
+```
+[claims@node1 Claims]$ .build.sh init
+[claims@node1 Claims]$ .configure --prefix=/home/claims/claims/Claims/install/
+[claims@node1 Claims]$ make
+[claims@node1 Claims]$ make install
+```
+### 3.2 set environment
+and set it in ~/.bashrc as follows:
+```
+[claims@node1 Claims]$ export CLAIMS_HOME=/home/claims/claims/Claims
+[claims@node1 Claims]$ export PATH=$CLAIMS_HOME/install/bin:$PATH
+[claims@node1 Claims]$ export LD_LIBRARY_PATH=$HADOOP_HOME/c++/Linux-amd64-64/lib:$BOOST_HOME/stage/lib:$JAVA_HOME/jre/lib/amd64/server:/usr/local/lib
+```
 
 ##4. Run the first query
 
