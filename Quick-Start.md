@@ -1,7 +1,7 @@
 Preparation environments: 64-bit machine, CentOS operating system, gcc-g++ 4.7.1 above.
 
 ##0. Add user in your machine
-We use 3 nodes(node1:10.11.1.190, node2:10.11.1.191, node3：10.11.1.192) to construct a cluster, in each of the three nodes:
+We use 3 nodes(node1:10.11.1.190, node2:10.11.1.191, node3:10.11.1.192) to construct a cluster, in each of the three nodes:
 ```
 [root@node1 ~]$useradd claims
 [root@node1 ~]$passwd claims
