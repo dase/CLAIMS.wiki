@@ -7,6 +7,7 @@ We use 3 nodes(node1:10.11.1.190, node2:10.11.1.191, node3:10.11.1.192) to const
 [root@node1 ~]$passwd claims
 ```
 ##1. Install hadoop
+We use C++ api of hadoop distributed file system to get the source data. So you must refer to this [documents](http://wiki.apache.org/hadoop/#Setting_up_a_Hadoop_Cluster) from Hadoop homepage. Note that you must use claims user.
 
 ##2. Install third party library
 
@@ -16,17 +17,17 @@ yum install numa(under root in the network environment)
 ```
 
 ### 2.1 install boost library
-Download boost1.53.0 from the [homepage](http://sourceforge.net/projects/boost/files/boost/1.53.0/). Please put it in supports/ dir, and set it in ~/.bashrc as follows:
+We use several boost libraries to help to implement serialization of execution query tree, date_time data type etc. Download boost1.53.0 from the [homepage](http://sourceforge.net/projects/boost/files/boost/1.53.0/). Please put it in supports/ dir, and set it in ~/.bashrc as follows:
 ```
 [claims@node1 supports]$ export BOOST_HOME=/home/claims/supports/boost_1_53_0
 [claims@node1 supports]$ source ~/.bashrc
 [claims@node1 supports]$ cd boost_1_53_0
-[claims@node1 boost_1_53_0]$ ./bootstrap.sh --with-libraries=serialization,system date_time
+[claims@node1 boost_1_53_0]$ ./bootstrap.sh --with-libraries=serialization,system,date_time
 [claims@node1 boost_1_53_0]$ ./bjam
 ```
 
 ### 2.2 install xs library
-Move the libxs-1.2.0.tar.gz from thirdparty into supports/, and do the following steps:
+XS is a socket library which will be used by C++ actor library Theron. Please move the libxs-1.2.0.tar.gz from thirdparty into supports/, and do the following steps:
 ```
 [claims@node1 supports]$ tar zxvf libxs-1.2.0.tar.gz
 [claims@node1 supports]$ cd libxs-1.2.0
@@ -38,7 +39,7 @@ Move the libxs-1.2.0.tar.gz from thirdparty into supports/, and do the following
 ```
 
 ### 2.3 install theron library
-Move the Theron-5.01.01.zip into supports/ dir, and set it in ~/.bashrc as follows: 
+Please move the Theron-5.01.01.zip into supports/ dir, Theron is a high performance C++ actor library, we only use it to send the query execution tree, and set it in ~/.bashrc as follows: 
 ```
 [claims@node1 supports]$ export THERON_HOME=/home/claims/supports/Theron-5.01.01
 [claims@node1 supports]$ source ~/.bashrc
@@ -47,7 +48,7 @@ Move the Theron-5.01.01.zip into supports/ dir, and set it in ~/.bashrc as follo
 ```
 
 ### 2.4 install libconfig library
-Move the libconfig-1.4.9 from thirdparty into supports/, and do the following steps:
+Please move the libconfig-1.4.9 from thirdparty into supports/, libconfig is a library which will be used to parse configuration file, and do the following steps:
 ```
 [claims@node1 supports]$ cd libconfig-1.4.9
 [claims@node1 libconfig-1.4.9]$ ./configure
@@ -56,7 +57,7 @@ Move the libconfig-1.4.9 from thirdparty into supports/, and do the following st
 ```
 
 ### 2.5 install gtest library
-Move the gtest into supports/ dir, and set it in ~/.bashrc as follows: 
+Please move the gtest into supports/ dir, we use the gtest framework to test claims, and set it in ~/.bashrc as follows: 
 ```
 [claims@node1 supports]$ export GTEST_HOME=/home/claims/supports/gtest-1.7.0
 [claims@node1 supports]$ source ~/.bashrc
@@ -70,7 +71,7 @@ Move the gtest into supports/ dir, and set it in ~/.bashrc as follows:
 copy config.template to config. and configure the config file according to your machine.
 
 ### 3.1 install claims
-enter the main dir of claims, and do the following steps:
+We use automake build system to build claims, if you have PR to submit, please refer to the following steps. But before you must successfully run the all tests. Enter the main dir of claims, and do the following steps:
 ```
 [claims@node1 Claims]$ .build.sh init
 [claims@node1 Claims]$ .configure --prefix=/home/claims/claims/Claims/install/
@@ -78,7 +79,7 @@ enter the main dir of claims, and do the following steps:
 [claims@node1 Claims]$ make install
 ```
 ### 3.2 set environment
-and set it in ~/.bashrc as follows:
+You must set up all relevant environment parameter, and set it in ~/.bashrc as follows:
 ```
 [claims@node1 Claims]$ export CLAIMS_HOME=/home/claims/claims/Claims
 [claims@node1 Claims]$ export PATH=$CLAIMS_HOME/install/bin:$PATH
@@ -174,3 +175,5 @@ expander_adaptivity_check_frequency=1000
  
 enable_expander_adaptivity=0
 ```
+
+If you have any questions, welcome to start a issue about your problem on Claims github homepage.
