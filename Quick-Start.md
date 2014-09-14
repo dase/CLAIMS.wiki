@@ -176,4 +176,5 @@ expander_adaptivity_check_frequency=1000
 enable_expander_adaptivity=0
 ```
 
-If you have any questions, welcome to start a issue about your problem on Claims github homepage.
+## Notation:
+If you have any questions, welcome to start a issue about your problem on Claims github homepage, we are very appreciate that.
