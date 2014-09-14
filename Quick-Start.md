@@ -7,7 +7,7 @@ We use 3 nodes(node1:10.11.1.190, node2:10.11.1.191, node3:10.11.1.192) to const
 [root@node1 ~]$passwd claims
 ```
 ##1. Install hadoop
-We use C++ api of hadoop distributed file system to get the source data. So you must refer to this [documents](http://wiki.apache.org/hadoop/#Setting_up_a_Hadoop_Cluster) from Hadoop homepage. Note that you must use claims user.
+We use C++ api of hadoop distributed file system to get the source data. So you must refer to this [documents](http://wiki.apache.org/hadoop/#Setting_up_a_Hadoop_Cluster) to install Hadoop, from Hadoop homepage. Note that you must use claims user.
 
 ##2. Install third party library
 
