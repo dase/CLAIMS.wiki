@@ -1,4 +1,4 @@
-c++ 2011 and llvm require gcc version later than 4.7.
+c++11 and llvm require gcc version later than 4.7.
 
 
 Updating gcc directly usually causes nightmare. 
