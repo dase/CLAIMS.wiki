@@ -1,23 +1,27 @@
-Preparation environments: 64-bit machine, CentOS operating system, gcc-g++ 4.7.1 above.
+CLAIMS runs on clusters of shared-nothing servers, where each server hosts a single CLAIMS instance. One instance actors as the mater, while others are slavers. On each of the server, follow the instructions below to install and execute CLAIMS. Without otherwise specification, the operators on the master node and the slave nodes are the same (This allow you to use tools like [cssh](http://cssh.sourceforge.net) to facilitate your work).
 
-##0. Add user in your machine
-We use 3 nodes(node1:10.11.1.190, node2:10.11.1.191, node3:10.11.1.192) to construct a cluster, in each of the three nodes:
+
+####Requirement
+Operating system: CentOS 6.3 (x86_64) or above.
+
+##0. Create users
 ```
 [root@node1 ~]$useradd claims
 [root@node1 ~]$passwd claims
 ```
 ##1. Install hadoop
-We use C++ api of hadoop distributed file system to get the source data. So you must refer to this [documents](http://wiki.apache.org/hadoop/#Setting_up_a_Hadoop_Cluster) to install Hadoop, from Hadoop homepage. Note that you must use claims user.
+CLAIMS leverages Hadoop Distributed File System (HDFS) for persistent data storage. To install Hadoop, refer to [Installation manual](http://wiki.apache.org/hadoop/#Setting_up_a_Hadoop_Cluster). Note that you must use claims user.
 
 ##2. Install third party library
 
-### 2.0 install numa library
+#### 2.0 install numa library
+The codes in CLAIMS are NUMA-aware, which requires numa libraries. Installing numa libraries is a must for CLAIMS compiling, even if the hardware is not under UNMA architectures. To install numa libraries, make sure your machines are connected to the Internet and use the yum command.
 ```
-yum install numa(under root in the network environment)
+sudo yum install -y numa*
 ```
 
-### 2.1 install boost library
-We use several boost libraries to help to implement serialization of execution query tree, date_time data type etc. Download boost1.53.0 from the [homepage](http://sourceforge.net/projects/boost/files/boost/1.53.0/). Please put it in supports/ dir, and set it in ~/.bashrc as follows:
+#### 2.1 install boost library
+We use several boost libraries to for serialization of execution query plan, catalog persistence, date_time, data type, etc. Download boost1.53.0 from [here](http://sourceforge.net/projects/boost/files/boost/1.53.0/). Move the downloaded file into ~/supports/ dir, and then use the following commands to install the boost components and set the corresponding environment for CLAIMS:
 ```
 [claims@node1 supports]$ export BOOST_HOME=/home/claims/supports/boost_1_53_0
 [claims@node1 supports]$ source ~/.bashrc
@@ -27,7 +31,7 @@ We use several boost libraries to help to implement serialization of execution q
 ```
 
 ### 2.2 install xs library
-XS is a socket library which will be used by C++ actor library Theron. Please move the libxs-1.2.0.tar.gz from thirdparty into supports/, and do the following steps:
+XS is a socket library which will be used by [Theron](www.theron-library.com/), a C++ actor library. Please move the libxs-1.2.0.tar.gz from thirdparty into ~/supports/, and do the following steps:
 ```
 [claims@node1 supports]$ tar zxvf libxs-1.2.0.tar.gz
 [claims@node1 supports]$ cd libxs-1.2.0
@@ -39,16 +43,16 @@ XS is a socket library which will be used by C++ actor library Theron. Please mo
 ```
 
 ### 2.3 install theron library
-Please move the Theron-5.01.01.zip into supports/ dir, Theron is a high performance C++ actor library, we only use it to send the query execution tree, and set it in ~/.bashrc as follows: 
+[Theron](www.theron-library.com/) is a high performance C++ actor library, which is widely used in CLAIMS for execution query plan shipping and communications across CLAIMS instances. Please move `Theron-5.01.01.zip` into supports/ dir,  The following commands install Theron and set the environment.
 ```
 [claims@node1 supports]$ export THERON_HOME=/home/claims/supports/Theron-5.01.01
 [claims@node1 supports]$ source ~/.bashrc
 [claims@node1 supports]$ cd Theron-5.01.01
-[claims@node1 Theron-5.01.01]$ make xs=on mode=debug (no worries if you met a error)
+[claims@node1 Theron-5.01.01]$ make xs=on mode=debug (if the make complaints "cannot find -ld_xs", don't worry and ignore this error)
 ```
 
 ### 2.4 install libconfig library
-Please move the libconfig-1.4.9 from thirdparty into supports/, libconfig is a library which will be used to parse configuration file, and do the following steps:
+CLAIMS use libconfig to parse CLAIMS configuration file. Please move the libconfig-1.4.9 from thirdparty into ~/supports/, and do the following steps:
 ```
 [claims@node1 supports]$ cd libconfig-1.4.9
 [claims@node1 libconfig-1.4.9]$ ./configure
@@ -57,7 +61,7 @@ Please move the libconfig-1.4.9 from thirdparty into supports/, libconfig is a l
 ```
 
 ### 2.5 install gtest library
-Please move the gtest into supports/ dir, we use the gtest framework to test claims, and set it in ~/.bashrc as follows: 
+We use the gtest framework to test CLAIMS. Please move the gtest into supports/ dir, , and set it in ~/.bashrc as follows: 
 ```
 [claims@node1 supports]$ export GTEST_HOME=/home/claims/supports/gtest-1.7.0
 [claims@node1 supports]$ source ~/.bashrc
@@ -66,25 +70,27 @@ Please move the gtest into supports/ dir, we use the gtest framework to test cla
 [claims@node1 gtest-1.7.0]$ ar -rv libgtest.a gtest-all.o
 ```
 
-##3. Install claims
-### 3.0 configure the config file
-copy config.template to config. and configure the config file according to your machine.
+##3. Install CLAIMS
 
-### 3.1 install claims
+
+### 3.0 install claims
 We use automake build system to build claims, if you have PR to submit, please refer to the following steps. But before you must successfully run the all tests. Enter the main dir of claims, and do the following steps:
 ```
 [claims@node1 Claims]$ .build.sh init
 [claims@node1 Claims]$ .configure --prefix=/home/claims/claims/Claims/install/
 [claims@node1 Claims]$ make
-[claims@node1 Claims]$ make install
+[claims@node1 Claims]$ sudo make install
 ```
-### 3.2 set environment
+### 3.1 set environment
 You must set up all relevant environment parameter, and set it in ~/.bashrc as follows:
 ```
 [claims@node1 Claims]$ export CLAIMS_HOME=/home/claims/claims/Claims
 [claims@node1 Claims]$ export PATH=$CLAIMS_HOME/install/bin:$PATH
 [claims@node1 Claims]$ export LD_LIBRARY_PATH=$HADOOP_HOME/c++/Linux-amd64-64/lib:$BOOST_HOME/stage/lib:$JAVA_HOME/jre/lib/amd64/server:/usr/local/lib
 ```
+
+### 3.2 configure the config file
+copy config.template to config. and configure the config file according to your machine.
 
 ##4. Run the first query
 
@@ -165,15 +171,16 @@ hdfs_master_ip="10.11.1.190"
 #master node port of hdfs
 hdfs_master_port=9000
  
-#max parallelism degree of single machine 
+#max parallelism degree of single machine, set the value as many as the number of physical cores on the machine.
 max_degree_of_parallelism=1
  
-#initial parallelism degree of single machine
+#initial parallelism degree of single machine (optional, default = 1 )
 initial_degree_of_parallelism=1
  
-expander_adaptivity_check_frequency=1000
+expander_adaptivity_check_frequency=1000 (optional, default = 1000 )
  
-enable_expander_adaptivity=0
+#whether enable the adaptivity of intra-node parallelism. 
+enable_expander_adaptivity=0 (optional, default =0)
 ```
 
 ## Notation:
