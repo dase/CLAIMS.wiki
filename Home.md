@@ -58,17 +58,5 @@ Beneficial from the smart and massively parallelism and the in-memory data proce
 8. Lei Zhang, Zhuhe Fang, Minqi Zhou，Lan Huang, Join Algorithms Towards In-memory Computing, Journal of East China Normal University, 2014
 9. Yongfeng Li, Minqi Zhou, Hualiang Hu, Survey of resource uniform management and scheduling in cluster, Journal of East China Normal University, 2014
 
-
-# setup steps:
-```
-1. ./build.sh init
-2. configure --prefix=/your/install/path 
-3. make
-4. make install
-```
-
-# cleanup steps:
-```
-1. make distclean
-1. build.sh clean
-```
+# Quick Start
+Try our CLAIMS, following [Quick Start](https://github.com/dase/Claims/wiki/Quick-Start).
