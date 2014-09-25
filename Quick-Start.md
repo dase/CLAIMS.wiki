@@ -72,6 +72,7 @@ We use the gtest framework to test CLAIMS. Please move the gtest into supports/ 
 
 ##3. Install CLAIMS
 
+CLAIMS uses llvm, which requires the gcc 4.7.1 or above. To update gcc without effecting the entire system, follow [this](https://github.com/dase/Claims/wiki/Updating-gcc) to install devtoolset.
 
 ### 3.0 install claims
 We use automake build system to build claims, if you have PR to submit, please refer to the following steps. But before you must successfully run the all tests. Enter the main dir of claims, and do the following steps:
@@ -82,7 +83,7 @@ We use automake build system to build claims, if you have PR to submit, please r
 [claims@node1 Claims]$ sudo make install
 ```
 ### 3.1 set environment
-You must set up all relevant environment parameter, and set it in ~/.bashrc as follows:
+You must set up all relevant environment parameters, and set it in ~/.bashrc as follows:
 ```
 [claims@node1 Claims]$ export CLAIMS_HOME=/home/claims/claims/Claims
 [claims@node1 Claims]$ export PATH=$CLAIMS_HOME/install/bin:$PATH
