@@ -31,7 +31,9 @@ We use several boost libraries to for serialization of execution query plan, cat
 ```
 
 or you can use yum to install the boost lib like:
+```
 [root@node1 supports]$yum install boost
+```
 
 ### 2.2 install xs library
 XS is a socket library which will be used by [Theron](www.theron-library.com/), a C++ actor library. Please move the libxs-1.2.0.tar.gz from thirdparty into ~/supports/, and do the following steps:
@@ -64,7 +66,9 @@ CLAIMS use libconfig to parse CLAIMS configuration file. Please move the libconf
 ```
 
 or you can use yum to install the libconfig lib like:
+```
 [root@node1 supports]$yum install libconfig
+```
 
 ### 2.5 install gtest library
 We use the gtest framework to test CLAIMS. Please move the gtest into supports/ dir, , and set it in ~/.bashrc as follows: 
