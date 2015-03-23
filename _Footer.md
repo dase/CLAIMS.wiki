@@ -1,1 +1,1 @@
-If you have any question, do not hesitate to contract us.
+If you have any question, do not hesitate to contract us. Email: wangli1426@gmail.com
