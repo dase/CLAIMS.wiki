@@ -1,8 +1,11 @@
-c++11 and llvm require gcc version later than 4.7.
+c++11 and llvm require gcc version later than 4.7. 
 
 There are three ways to do this:
+
 1. install later version of gcc manually
+
 2. or, install devtoolset-1.1
+
 3. or, install devtoolset-2
  
 Since updating gcc directly usually causes nightmare, we highly recommend you to install devtoolset instead. By using devtoolsets, you can freely switch the gcc version between high version and the original version without any effects to the system.
