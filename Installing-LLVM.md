@@ -10,14 +10,14 @@ following standard steps: download -> decompress -> ./configure--> make --> sudo
 
 #### 2. Install llvm
 ```
-$svn co http://llvm.org/svn/llvm-project/llvm/tags/RELEASE_360/final llvm
+$svn co http://llvm.org/svn/llvm-project/llvm/tags/RELEASE_350/final llvm
 $cd llvm/tools
-$svn co http://llvm.org/svn/llvm-project/cfe/tags/RELEASE_360/final clang
+$svn co http://llvm.org/svn/llvm-project/cfe/tags/RELEASE_350/final clang
 $cd ..
 $cd projects
-$svn co http://llvm.org/svn/llvm-project/compiler-rt/tags/RELEASE_360 compiler-rt
+$svn co http://llvm.org/svn/llvm-project/compiler-rt/tags/RELEASE_350/final compiler-rt
 $cd ..
-$make build
+$mkdir build
 $cd build
 $../configure
 $make -j4
