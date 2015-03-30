@@ -19,7 +19,7 @@ $svn co http://llvm.org/svn/llvm-project/compiler-rt/tags/RELEASE_350/final comp
 $cd ..
 $mkdir build
 $cd build
-$../configure
+$../configure --enable-optimized
 $make -j4
 $sudo make install
 ```
