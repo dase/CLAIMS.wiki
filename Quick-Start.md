@@ -13,7 +13,7 @@ Operating system: CentOS 6.3 (x86_64) or above.
 CLAIMS leverages Hadoop Distributed File System (HDFS) for persistent data storage. To install Hadoop, refer to [Installation manual](http://wiki.apache.org/hadoop/#Setting_up_a_Hadoop_Cluster). Note that you must use claims user.
 
 ##2. Install third party library
-
+note: all third party libraries and executable shell script at http://yunpan.cn/cmGZu9zBT6Ld6 (password: 40e7), if they can be run successfully, omit the steps listed below.
 #### 2.0 install numa library
 The codes in CLAIMS are NUMA-aware, which requires numa libraries. Installing numa libraries is a must for CLAIMS compiling, even if the hardware is not under UNMA architectures. To install numa libraries, make sure your machines are connected to the Internet and use the yum command.
 ```
