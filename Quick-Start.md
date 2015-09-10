@@ -11,6 +11,7 @@ Operating system: CentOS 6.3 (x86_64) or above.
 ```
 ##1. Install hadoop
 Note：if you just try to run CLAIMS at one node, you can omit this step.
+
 CLAIMS leverages Hadoop Distributed File System (HDFS) for persistent data storage. To install Hadoop, refer to [Installation manual](http://wiki.apache.org/hadoop/#Setting_up_a_Hadoop_Cluster). Note that you must use claims user.
 
 ##2. Install third party library
