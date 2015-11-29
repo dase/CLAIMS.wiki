@@ -1,4 +1,5 @@
 * [[Home]]
+* [[Introduction]]
 * [[How to Install]]
 * [[How to Use]]
 * [[How to Contribute]]
