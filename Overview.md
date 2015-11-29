@@ -47,6 +47,14 @@ Beneficial from the smart and massively parallelism and the in-memory data proce
 
 [Lin Gu]() is responsible for designing the demo cases of CLAIMS.
 
+[Yang Yu]() 
+
+[Han Zhang]()
+
+[Lanxuan Tong]()
+
+[Lingyun Chen]()
+
 #Publications
 1. Li Wang, Minqi Zhou, Zhenjie Zhang, Yin Yang, Ming-chien Shan, Aoying Zhou. Elastic Pipelining in In-Memory Database Cluster. Submitted to SIGMOD 2015.
 2. Li Wang, Minqi Zhou, Zhenjie Zhang, Ming-chien Shan, Aoying Zhou. NUMA-aware Scalable and Efficient Aggregation on Large Domains. Accepted by TKDE.
@@ -58,5 +66,3 @@ Beneficial from the smart and massively parallelism and the in-memory data proce
 8. Lei Zhang, Zhuhe Fang, Minqi Zhou，Lan Huang, Join Algorithms Towards In-memory Computing, Journal of East China Normal University, 2014
 9. Yongfeng Li, Minqi Zhou, Hualiang Hu, Survey of resource uniform management and scheduling in cluster, Journal of East China Normal University, 2014
 
-# Quick Start
-Try our CLAIMS, following [Quick Start](https://github.com/dase/Claims/wiki/Quick-Start).
