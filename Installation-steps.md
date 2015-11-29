@@ -1,4 +1,4 @@
-# How to Install
+# Installation steps
 0. Requirement
 
    (1) Compiler Requirement
