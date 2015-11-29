@@ -18,7 +18,7 @@
 
          tar -xzvf Thirdparty.tar.gz 
 
-    (3) yum the shell 
+    (3) run the shell 
       
         cd Thirdparty
 
@@ -40,13 +40,27 @@
 
     make install
 
-4. Uninstallation and Clean
+4. Configure
+
+    Default configure file at /CLAIMS/conf/config, **please set the path for data and catalog!**
+
+5. Run and Test
+    
+    cd /.../CLAIMS/build/bin/
+    
+    ./claimsserver
+    
+    ./client 127.0.0.1 10000
+    
+    Note: ./claimsserver -h can give you help, ./client ip port, ./test --ip 127.0.0.1 --port 10000 for test if you have tpc-h partition=1 and sf=1 data 
+
+6. Uninstallation and Clean
 
     make distclean (at /.../CLAIMS/build/)
 
     ./build.sh clean (at /.../CLAIMS/)
 
-5. Question
+7. Question
 
 
 
