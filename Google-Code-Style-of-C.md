@@ -1,1 +1,0 @@
-[Google code style of C++](http://zh-google-styleguide.readthedocs.org/en/latest/google-cpp-styleguide/contents/)
