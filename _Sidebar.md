@@ -7,7 +7,7 @@
 * [[How to Use]]
     * [[DDL of SQL]]
     * [[DML of SQL]]
-* [How to Contribute]
+* [[How to Contribute]]
     * [[Reading list]]
     * [[Google code style of C++]]
     * [[How to Add Return Code]]
