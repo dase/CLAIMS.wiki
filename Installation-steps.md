@@ -16,13 +16,13 @@
 
     (2) uncompression the Thirdparty.tar.gz and read the README of the folder
  ```
-         tar -xzvf Thirdparty.tar.gz 
+     tar -xzvf Thirdparty.tar.gz 
  ```
     (3) run the shell 
  ```    
-        cd Thirdparty
+    cd Thirdparty
 
-        ./Thirdparty.sh
+    ./Thirdparty.sh
  ```
 2. Initialize git and git clone CLAIMS
 
