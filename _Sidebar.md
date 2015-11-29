@@ -1,9 +1,9 @@
 * [[Home]]
 * [[Introduction]]
-* [[How to Install]]
+* How to Install
+    * [Installation steps]
     * [[Updating gcc]]
     * [[Configure]]
-    * [[bashrc]]
 * [[How to Use]]
 * [[How to Contribute]]
 * [[Connect to Us]]
