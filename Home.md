@@ -2,7 +2,7 @@ CLAIMS is an open source system for concurrent data ingestion & data analysis ru
 
 ### 1. Main Page
 
-       [http://dase.ecnu.edu.cn/claims/index.html](http://dase.ecnu.edu.cn/claims/index.html)
+ [http://dase.ecnu.edu.cn/claims/index.html](http://dase.ecnu.edu.cn/claims/index.html)
 
 ### 2. Contents
 
