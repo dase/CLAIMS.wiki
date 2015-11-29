@@ -10,7 +10,7 @@
 * [[How to Contribute]]
     * [[Reading list]]
     * [[Google code style of C++]]
-    * [[How to Add Return Code]]
-    * [[How to Add gtest]]
+    * [[Add Return Code]]
+    * [[Add gtest]]
     * [Doxygen file](http://dase.ecnu.edu.cn/claims/index.html)
 * [[Connect to Us]]
