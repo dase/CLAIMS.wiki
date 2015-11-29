@@ -9,7 +9,7 @@
     * [[DML of SQL]]
 * [[How to Contribute]]
     * [[Reading list]]
-    * [[Google code style of C++]]
+    * [[Google Code Style of C++]]
     * [[Add Return Code]]
     * [[Add gtest]]
     * [Doxygen file](http://dase.ecnu.edu.cn/claims/index.html)
