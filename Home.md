@@ -17,7 +17,9 @@ CLAIMS is an open source system for concurrent data ingestion & data analysis ru
     * [[DML of SQL]]
 * [[How to Contribute]]
     * [[Reading list]]
-    * [[Google code style of C++]]
-    * [[How to Add Return Code]]
-    * [[How to Add gtest]]
+    * [Google Code Style of C++](http://zh-google-styleguide.readthedocs.org/en/latest/google-cpp-styleguide/contents/)
+    * [[Add Return Code]]
+    * [[Add gtest]]
+    * [Doxygen file](http://dase.ecnu.edu.cn/claims/index.html)
+* [Bugs and Suggestions](https://github.com/dase/CLAIMS/issues)
 * [[Connect to Us]]
