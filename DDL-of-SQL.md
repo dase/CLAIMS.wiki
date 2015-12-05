@@ -7,7 +7,14 @@
            CREATE TABLE [IF NOT EXISTS] table_name (column_name data_type, ...);
 
         1.2 Data type 
-         Data type               Explanation             Fields
+| Data type     | Explanation   | Fields |
+| ------------- |:-------------:| ------:|
+| col 3 is      | right-aligned | $1600  |
+| col 2 is      | centered      |   $12  |
+| zebra stripes | are neat      |    $1  |
+| zebra stripes | are neat      |    $1  |
+| zebra stripes | are neat      |    $1  |
+                                     
 
         * Boolean               Yes/No variable           BIT
                                 true/false/NULL
