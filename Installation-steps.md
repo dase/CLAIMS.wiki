@@ -42,7 +42,7 @@
  ```
 4. Configure
 
-    Default configure file at /CLAIMS/conf/config, **please set the path for data and catalog! and do not forget change ip**
+    Default configure file at /CLAIMS/conf/config, **please set the path for data and catalog! and do not forget change ip。**
 
 5. Run and Test
  ```   
@@ -70,6 +70,6 @@
     (2) 链接是出现undefined reference to `boost::archive::archive_exception::archive_exception()'./demo.o: In  function `void boost::archive 类似错误。
     该错误表现为缺少动态链接库。但可能是由于未include正确的boost头文件导致的。在编译的include设置中添加如下路径：/home/imdb/supports/boost_1_53_0
     
-    (3)在make -j4 步骤时会出现can't find Theron 问题
+    (3)在make -j4 步骤时会出现can't find Theron.h 问题
 
     出现此问题的主要原因是在执行Thirdpatry时,#Theron-5.01.01 install下的make -j4 xs=on mode=debug没有执行，只需要cd Theron-5.01.01下 输入 make -j4 xs=on mode=debug即可
