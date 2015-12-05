@@ -14,6 +14,10 @@
 | zebra stripes | are neat      |    $1  |
 | zebra stripes | are neat      |    $1  |
 | zebra stripes | are neat      |    $1  |
+| zebra stripes | are neat      |    $1  |
+| zebra stripes | are neat      |    $1  |
+| zebra stripes | are neat      |    $1  |
+| zebra stripes | are neat      |    $1  |
                                      
 
         * Boolean               Yes/No variable           BIT
