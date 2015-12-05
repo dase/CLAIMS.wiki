@@ -7,56 +7,20 @@
            CREATE TABLE [IF NOT EXISTS] table_name (column_name data_type, ...);
 
         1.2 Data type 
-| Data type     | Explanation   | Fields |
-| ------------- |:-------------:| ------:|
-| col 3 is      | right-aligned | $1600  |
-| col 2 is      | centered      |   $12  |
-| zebra stripes | are neat      |    $1  |
-| zebra stripes | are neat      |    $1  |
-| zebra stripes | are neat      |    $1  |
-| zebra stripes | are neat      |    $1  |
-| zebra stripes | are neat      |    $1  |
-| zebra stripes | are neat      |    $1  |
-| zebra stripes | are neat      |    $1  |
-                                     
-
-        * Boolean               Yes/No variable           BIT
-                                true/false/NULL
-        
-        * SmallInt              2 bytes signed           SMALLINT  
-                                integer
-
-        * Int                   4 bytes signed            INT
-                                integer       
- 
-        * ULong                 8 bytes unsigned          BIGINT 
-                                integer                   UNSIGNED
-
-        * Float                 4 bytes floating          FLOAT
-                                point numbers 
-
-        * Double                8 bytes floating          DOUBLE
-                                point numbers
-
-        * Decimal               16 bytes high precision   DECIMAL
-                                real number
-
-        * String                Variable length strings   VARCHAR
-
-        * Date                  4 bytes date from          DATE 
-                                “1400-01-01” to
-                                “9999-12-31”
- 
-        * Time                  8 bytes time from          TIME
-                                “00:00:00.000000” to
-                                “23:59:59.999999”
-
-        * DateTime              A combination of date      DATETIME
-                                and time type which 
-                                costs 8 bytes to store.
-                                From “1400-01-01 00:00:
-                                00.000000” to “9999-12-31
-                                23:59:59.999999”
+| Data type     |              Explanation            |    Fields   |
+| ------------- |:-----------------------------------:| -----------:|
+| Boolean       | Yes/No variable true/false/NULL     |        BIT  | 
+| SmallInt      | 2 bytes signed integer -2^15~2^15   |   SMALLINT   |
+| USmallInt     | 2 bytes unsigned integer 0~2^16     |   SMALLINT UNSIGNED  |
+| Int | 4 bytes signed integer -2^31~2^31-1    |   INT  |
+| ULong | 8 bytes unsigned integer 0~2^64-1     |    BIGINT UNSIGNED |
+| Float | 4 bytes floating point numbers      |    FLOAT  |
+|Double| 8 bytes floating point numbers     |   DOUBLE  |
+|Decimal| 16 bytes high precision real number |   DECIMAL|
+| String | Variable length strings    |    VARCHAR |
+|Date| 4 bytes date from “1400-01-01” to “9999-12-31”|   DATE  |
+| Time| 8 bytes time from “00:00:00.000000” to “23:59:59.999999”   |  TIME  |
+| DateTime |A combination of date and time type which costs 8 bytes to store. From “1400-01-01 00:00:00.000000” to “9999-12-31 23:59:59.999999”|  DATETIME |
         1.3 Example
            `CLAIMS>create table test1(a int, b float, c varchar(4));`
            `CLAIMS>CREATE TABLE IF NOT EXIST test2(a int, b smallint, c datetime);`
