@@ -1,6 +1,6 @@
 ###  CLAIMS DDL : CREATE TABLE，CREATE PROJECTION
 
-1.CREATE TABLE
+CREATE TABLE
     (This statement can create new table)
 
         1.1 Format
@@ -27,7 +27,8 @@
 `CREATE TABLE IF NOT EXIST test2(a int, b smallint, c datetime);`
 You can use 'show tables;' to check your tables
 
-2. CREATE PROJECTION
+
+CREATE PROJECTION
         
         (This statement can create projection on a table in CLAIMS,After created a table 
         you must execute this statement,otherwise you can not do normal operation on this table.
@@ -41,4 +42,4 @@ You can use 'show tables;' to check your tables
         2.3 Example
 `CREATE PROJECTION ON test1（a, b, c）partitioned on a;`
 
-`CREATE PROJECTION ON test1(a, b, c) number  = 3 partitioned on a;`
+ `CREATE PROJECTION ON test1(a, b, c) number  = 3 partitioned on a;`
