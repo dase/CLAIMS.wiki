@@ -48,7 +48,7 @@
  ```   
     cd /.../CLAIMS/build/bin/
     
-    ./claimsserver -c .../CLAIMS/conf/config
+    ./claimsserver 
     
     ./client 127.0.0.1 10000
  ``` 
