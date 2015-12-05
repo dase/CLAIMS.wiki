@@ -38,5 +38,6 @@ You can use 'show tables;' to check your tables
              Expr ：Specifies the number of partitions to create, if not specified, the default is 1.
              Column_name：Specifies the projection of the key(only one) and must be included in the (column_name,...).
         2.3 Example
-             CREATE PROJECTION ON test1（a, b, c）partitioned on a;
-             CREATE PROJECTION ON test1(a, b, c) number  = 3 partitioned on a;
+`CREATE PROJECTION ON test1（a, b, c）partitioned on a;`
+
+`CREATE PROJECTION ON test1(a, b, c) number  = 3 partitioned on a;`
