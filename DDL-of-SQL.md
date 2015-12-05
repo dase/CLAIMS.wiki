@@ -1,6 +1,6 @@
- CLAIMS DDL : CREATE TABLE，CREATE PROJECTION
+###  CLAIMS DDL : CREATE TABLE，CREATE PROJECTION
 
-    1. CREATE TABLE
+    1.CREATE TABLE
     (This statement can create new table in CLAIMS)
 
         1.1 Format
@@ -52,8 +52,8 @@
        You can use 'show tables;' to check your tables
 
     2. CREATE PROJECTION
-       (This statement can create projection on a table in CLAIMS,After created a table you 
-       **HAVE** **TO**  execute this statement,otherwise you can not do normal operation on this table.
+       (This statement can create projection on a table in CLAIMS,After created a table you must execute this        
+        statement,otherwise you can not do normal operation on this table.
         you can create one or more projection on a table)
         2.1 Format
              CREATE PROJECTION ON table_name(column_name,…) [NUMBER ＝expr ] PARTITIONED ON column_name;
@@ -64,8 +64,3 @@
         2.3 Example
              CREATE PROJECTION ON test1（a, b, c）partitioned on a;
              CREATE PROJECTION ON test1(a, b, c) number  = 3 partitioned on a;
-
-       
-
- 
-  
