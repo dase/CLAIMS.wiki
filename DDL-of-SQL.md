@@ -22,9 +22,10 @@
 | Time| 8 bytes time from “00:00:00.000000” to “23:59:59.999999”   |  TIME  |
 | DateTime |A combination of date and time type which costs 8 bytes to store. From “1400-01-01 00:00:00.000000” to “9999-12-31 23:59:59.999999”|  DATETIME |
         1.3 Example
-           `CLAIMS>create table test1(a int, b float, c varchar(4));`
-           `CLAIMS>CREATE TABLE IF NOT EXIST test2(a int, b smallint, c datetime);`
-       You can use 'show tables;' to check your tables
+`CLAIMS>create table test1(a int, b float, c varchar(4));`
+
+`CLAIMS>CREATE TABLE IF NOT EXIST test2(a int, b smallint, c datetime);`
+You can use 'show tables;' to check your tables
 
     2. CREATE PROJECTION
        (This statement can create projection on a table in CLAIMS,After created a table 
