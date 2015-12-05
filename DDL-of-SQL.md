@@ -53,7 +53,7 @@
 
     2. CREATE PROJECTION
        (This statement can create projection on a table in CLAIMS,After created a table you 
-        **have to**  execute this statement,otherwise you can not do normal operation on this table.
+       **have** **to**  execute this statement,otherwise you can not do normal operation on this table.
         you can create one or more projection on a table)
         2.1 Format
              CREATE PROJECTION ON table_name(column_name,…) [NUMBER ＝expr ] PARTITIONED ON column_name;
