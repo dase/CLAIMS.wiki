@@ -1,7 +1,7 @@
 ###  CLAIMS DDL : CREATE TABLE，CREATE PROJECTION
 
     1.CREATE TABLE
-    (This statement can create new table in CLAIMS)
+    (This statement can create new table)
 
         1.1 Format
            CREATE TABLE [IF NOT EXISTS] table_name (column_name data_type, ...);
