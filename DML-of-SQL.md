@@ -70,12 +70,59 @@
 |expr BETWEEN expr1 AND expr2| expr1 and expr2 's compare operation is compatible with the expr|  a between 2 and 4||
 |DATE_ADD(date,INTERVAL expr type) DATE_SUB(date,INTERVAL expr type)|date : Date type String expr : non-negative Integer type : day,month,year|DATE_ADD('2014-9-7',INTERVAL 3 day)|Date constants must be delimited as 2010-10-05|
         3.4 Special Case Description
-    **Region Table**
-
+         Region Table
 | regionkey (bigint unsigned) |        name(varchar(30))    |
-| ------------- |:-----------------------------------------:|
+| :-------------: |:-----------------------------------------:|
 | 0|Africa|
-| 0|Africa| 
-| 0|Africa| 
-| 0|Africa|   
-     
+| 1|America| 
+| 2|Asia| 
+| 3|Europe|
+| 4|Middle|
+         National table
+|nationkey (bigint unsigned) |  name(varchar(30)) |  regionkey (bigint unsigne) |
+| :-------------: |:-----------------------------------:| :-----------:|
+| 0|CHINA|2|
+| 1|UNITED STATES|1| 
+| 2|RUSSIA|3| 
+| 3|KENYA|0| 
+| 4|JORDAN|4| 
+| 5|INDIA|2|   
+  
+**(1) aggregation function and group by** 
+       
+if "select_list" exist aggregation function（SUM()，COUNT()，AVG()，MAX()，MIN() and COUNT(*),
+Then the non-aggregation function attribute columns exist in "select_list" are a subset of 
+the attribute columns in "groupby_list".If a expression in "groupby_list",and it also appear in  
+"select_list",then this expression must use alias in "select_list",and use this alias in "orderby"
+and "having" refer to this expression. "groupby" expression mathematical operation.
+
+`select max(nationkey),regionkey%5 as regionkey from nation group by regionkey;`
+
+**Result**
+
+|max(nationkey)|regionkey |
+| :-------------: |:-----------------------------------:|
+| 3|0|
+| 1|1|
+| 5|2|
+| 2|3|
+| 4|4|
+Explanation:  regionkey%5 must declare a alias in select_list like regionkey, in group by use regionkey to refer.
+
+**(2)join**
+
+join connection can be divided into inner join and outer join.outer join can be divided into left outer join and right outer join and full outer join.After the two tables join, you can use "ON specified condition"to filter.Currently ,CLAIMS support " Ta join Tb  [ON condition]" support equal join and corss join。 
+
+`select nation.name,region.name  
+from nation join region on nation.regionkey = region.regionkey;` 
+
+**Result**
+
+|nation.name|region.name |
+| :--------: |:----------:|
+| CHINA|Asia|
+| UNITED STATES|America|
+| RUSSIA|Europe|
+|KENYA|Africa|
+| JORDAN|Middle|
+|INDIA|Asia|
