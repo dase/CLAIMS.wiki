@@ -4,7 +4,7 @@
     * [[Installation steps]]
     * [[Updating gcc]]
     * [[Configure]]
-* [[How to Use]]
+* How to Use
     * [[DDL of SQL]]
     * [[DML of SQL]]
 * [[How to Contribute]]
