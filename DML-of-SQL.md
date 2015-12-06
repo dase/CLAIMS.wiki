@@ -53,7 +53,7 @@
 | [LIMIT [offset,] row_count ] | Forced SELECT statement returns the specified number of records. LIMIT accept one or two digits natural numbers constant parameters, the offset (the default is 0), the maximum number  |  |
         3.3 Expression Support Sheet
 | Expression Type     |              Parameters required           |    Example   |Remark|
-| ------------- |:-----------------------------------:| :-----------:| :-----------:|
+| ------------- |:---------------------------:| :-----------:| :-----------:|
 | expr + expr   , expr - expr   , expr * expr   , expr / expr   , expr % expr| Compatible     |1+2 , 2-1 , 3*4 , 4/2 , 4%2 | do not boolean type data | 
 | expr AND expr , expr OR expr | Numeric, logic  |   1 and 0 , 1 or 0  ||
 | expr CMP (=,!=,>,<,>=,<=) expr| Compatible |  a>b ||
