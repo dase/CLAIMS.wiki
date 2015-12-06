@@ -68,7 +68,7 @@
 |CASE WHEN expr1 then expr2 [WHEN expr1 then expr2 else expr3]  END| The return type of expr1 is logical, expr2 is String|case when a%2=0 then 'even'   when a%2=1 then 'odd' else  'none'  end | |
 | CASE expr1 WHEN expr2 THEN expr3 [WHEN expr2 THEN expr3 else expr4] END|"=" is compatible in expr1 and expr2 ,expr3 and expr4 is  string| case sex when 1 then ‘male’ else ‘female’ end|it means expr1=expr2，so present expr3|
 |expr BETWEEN expr1 AND expr2| expr1 and expr2 's compare operation is compatible with the expr|  a between 2 and 4||
-|DATE_ADD(date,INTERVAL expr type) DATE_SUB(date,INTERVAL expr type)|date : Date type String expr : non-negative Integer type : day,month,year|DATE_ADD('2014-9-7',INTERVAL 3 day)|Date constants must be delimited as 2010-10-05|
+|DATE_ADD(date,INTERVAL expr type) DATE_SUB(date,INTERVAL expr type)|date : Date type String , expr : non-negative Integer , type : day,month,year|DATE_ADD('2014-9-7',INTERVAL 3 day)|Date constants must be delimited as 2010-10-05|
         3.4 Special Case Description
          Region Table
 | regionkey (bigint unsigned) |        name(varchar(30))    |
@@ -92,8 +92,7 @@
        
 if "select_list" exist aggregation function（SUM()，COUNT()，AVG()，MAX()，MIN() and COUNT(*),
 Then the non-aggregation function attribute columns exist in "select_list" are a subset of 
-the attribute columns in "groupby_list".If a expression in "groupby_list",and it also appear in  
-"select_list",then this expression must use alias in "select_list",and use this alias in "orderby"
+the attribute columns in "groupby_list".If a expression in "groupby_list",and it also appear in  "select_list",then this expression must use alias in "select_list",and use this alias in "orderby"
 and "having" refer to this expression. "groupby" expression mathematical operation.
 
 `select max(nationkey),regionkey%5 as regionkey from nation group by regionkey;`
