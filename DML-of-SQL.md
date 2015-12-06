@@ -30,7 +30,9 @@
 1. Explanation
            
        column_name：Specify the insertion of data for the column, if not, the default insert all columns.
+       
        (Expr,…)：Specify the insertion of content, you need to correspond with the specified column.Insert              multiple columns of data can use （expr, …）, …，Each data included by the parentheses, separated by commas
+
 1. Example
 
     `insert into test1 values(10,1.11);`
