@@ -14,7 +14,8 @@
      eg.“/home/imdb/data/table1”,”/home/imdb/data/table2”.
      
      The first column delimiter STRING specify only a character, if more than one character, take the first         
-     character. eg. ’\t’。The second column delimiter STRING specify only a character, if more than one character,    
+     character. 
+     eg. ’\t’。The second column delimiter STRING specify only a character, if more than one character,    
      take the first character. eg. ’\n’。
 
 (3) Example
