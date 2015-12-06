@@ -10,13 +10,14 @@
 
 (2) Explanation
 
-     expr_list：Specify the import data file path, you can enter multiple file paths, separated by commas.
-     eg.“/home/imdb/data/table1”,”/home/imdb/data/table2”.
+     expr_list：Specify the import data file path, you can enter multiple file paths, 
+     separated by commas. eg.“/home/imdb/data/table1”,”/home/imdb/data/table2”.
      
-     The first column delimiter STRING specify only a character, if more than one character, take the first         
-     character. 
-     eg. ’\t’。The second column delimiter STRING specify only a character, if more than one character,    
-     take the first character. eg. ’\n’。
+     The first column delimiter STRING specify only a character, if more than one 
+     character, take the first character.eg. ’\t’.
+     
+     The second column delimiter STRING specify only a character, if more than one 
+     character,take the first character. eg. ’\n’。
 
 (3) Example
 
@@ -28,14 +29,17 @@
 
 (1) Format
 
-       INSERT [INTO] table_name [(column_name, …)] VALUES (expr, …), …;
+     INSERT [INTO] table_name [(column_name, …)] VALUES (expr, …), …;
 (2) Explanation
            
-       column_name：Specify the insertion of data for the column, if not, the default insert all columns.
+     column_name：Specify the insertion of data for the column, if not,
+                    the default insert all columns.
        
-       (Expr,…)：Specify the insertion of content, you need to correspond with the specified column. 
+     (Expr,…)：Specify the insertion of content, you need to correspond 
+                 with the specified column. 
        
-       Insert multiple columns of data can use （expr, …）, …，Each data included by the parentheses, separated by commas
+     Insert multiple columns of data can use （expr, …）, …，Each data included
+     by the parentheses, separated by commas
 
 (3) Example
 
