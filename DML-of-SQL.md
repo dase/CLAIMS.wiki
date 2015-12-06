@@ -76,7 +76,7 @@
 | Expr[NOT] IN const_list | Corresponding parameter type is compatible   | a in (2,4,5) |IN=(=ANY)|
 | expr_row [NOT] IN const_row_list| Corresponding parameter type is compatible   | (a,b) in ((1,'a'),(2,'b'))||
 |- expr(negative expression) | the type has negative  | -a ||
-|NOT expr(Negative logic),  ! expr(Negative logic)=NOT expr| logic    |  not a , ! a ||
+|NOT expr(Negative logic)  ,  ! expr(Negative logic)=NOT expr| logic    |  not a , ! a ||
 |SUBSTRING(expr,start_position,length)|start_position,length is Non-negative integer|substring('string',2,4)||
 | TRIM([{BOTH \| LEADING \| TRAILING} [remstr] FROM] str) |remstr is a string which length is 1 | trim(' abc  '); , trim(BOTH 'a' FROM 'abca');|LEADING Start from the head , TRAILING Start from the tail|
 |UPPER(expr)| String| upper('abc') ||
@@ -84,7 +84,7 @@
 |CASE WHEN expr1 then expr2 [WHEN expr1 then expr2 else expr3]  END| The return type of expr1 is logical, expr2 is String|case when a%2=0 then 'even'   when a%2=1 then 'odd' else  'none'  end | |
 | CASE expr1 WHEN expr2 THEN expr3 [WHEN expr2 THEN expr3 else expr4] END|"=" is compatible in expr1 and expr2 ,expr3 and expr4 is  string| case sex when 1 then ‘male’ else ‘female’ end|it means expr1=expr2，so present expr3|
 |expr BETWEEN expr1 AND expr2| expr1 and expr2 's compare operation is compatible with the expr|  a between 2 and 4||
-|DATE_ADD(date,INTERVAL expr type) DATE_SUB(date,INTERVAL expr type)|date : Date type String , expr : non-negative Integer , type : day,month,year|DATE_ADD('2014-9-7',INTERVAL 3 day)|Date constants must be delimited as 2010-10-05|
+|DATE_ADD(date,INTERVAL expr type) DATE_SUB(date,INTERVAL expr type)|date : Date type String , expr : non-negative Integer ,type : day,month,year|DATE_ADD('2014-9-7',INTERVAL 3 day)|Date constants must be delimited as 2010-10-05|
 
 
 
