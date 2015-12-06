@@ -12,7 +12,7 @@
 | Data type     |              Explanation            |    Fields   |
 | ------------- |:-----------------------------------:| -----------:|
 | Boolean       | Yes/No variable true/false/NULL     |        BIT  | 
-| SmallInt      | 2 bytes signed integer -2^15~2^15   |   SMALLINT   |
+| SmallInt      | 2 bytes signed integer -2^15~2^15-1   |   SMALLINT   |
 | USmallInt     | 2 bytes unsigned integer 0~2^16     |   SMALLINT UNSIGNED  |
 | Int | 4 bytes signed integer -2^31~2^31-1    |   INT  |
 | ULong | 8 bytes unsigned integer 0~2^64-1     |    BIGINT UNSIGNED |
