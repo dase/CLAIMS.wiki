@@ -131,7 +131,7 @@ and "having" refer to this expression. "groupby" expression mathematical operati
 | 4|4|
 Explanation:  regionkey%5 must declare a alias in select_list like regionkey, in group by use regionkey to refer.
 
-**(2)join**
+**(2) join**
 
 join connection can be divided into inner join and outer join.outer join can be divided into left outer join and right outer join and full outer join.After the two tables join, you can use "ON specified condition"to filter.Currently ,CLAIMS support " Ta join Tb  [ON condition]" support equal join and corss join。 
 
