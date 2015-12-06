@@ -4,11 +4,11 @@
 
 (This statement is used to import data from the disk)
 
-(1). Format
+(1) Format
 
        LOAD TABLE table_name FROM expr_list with STRING, STRING;
 
-(2). Explanation
+(2) Explanation
 
      expr_list：Specify the import data file path, you can enter multiple file paths, separated by commas.
      eg.“/home/imdb/data/table1”,”/home/imdb/data/table2”.
@@ -16,7 +16,7 @@
      The first column delimiter STRING specify only a character, if more than one character, take the first  character. eg. ’\t’。
      The second column delimiter STRING specify only a character, if more than one character, take the first character. eg. ’\n’。
 
-(3). Example
+(3) Example
 
 `LOAD TABLE a from “/home/imdb/table.csv” with ‘\t’,’\n’;`
     
@@ -24,16 +24,16 @@
 
 (This statement is used to insert one or more data within a particular table)
 
-(1). Format
+(1) Format
 
        INSERT [INTO] table_name [(column_name, …)] VALUES (expr, …), …;
-(2). Explanation
+(2) Explanation
            
        column_name：Specify the insertion of data for the column, if not, the default insert all columns.
        
        (Expr,…)：Specify the insertion of content, you need to correspond with the specified column.Insert              multiple columns of data can use （expr, …）, …，Each data included by the parentheses, separated by commas
 
-(3). Example
+(3) Example
 
     `insert into test1 values(10,1.11);`
 
@@ -41,7 +41,7 @@
 
 ### 3. SELECT
 
-(1). Format
+(1) Format
 
          SELECT [ALL | DISTINCT] select_list [AS other_name]  
          FROM table_name | join_table
@@ -51,7 +51,7 @@
          [ORDER BY order_list [ASC | DESC]]
          [LIMIT [offset,]row_count ];
        
-(2). SELECT Clause Description
+(2) SELECT Clause Description
 
 | Clause     |              Explanation            |notation      |
 | :-------------: |:-----------------------------------:| :-----------:|
@@ -65,7 +65,7 @@
 |ORDER BY order_list [ASC \| DESC] |For ascending (ASC) or descending (DESC) display the query results. When you do not specify ASC or DESC, the default is ASC.|   order_list only specific properties, does not support digital|
 | [LIMIT [offset,] row_count ] | Forced SELECT statement returns the specified number of records. LIMIT accept one or two digits natural numbers constant parameters, the offset (the default is 0), the maximum number  |  |
 
-  (3).Expression Support Sheet
+  (3)Expression Support Sheet
 
 
 | Expression Type     |              Parameters required           |    Example   |Remark|
@@ -88,7 +88,7 @@
 
 
 
-  (4).Special Case Description
+  (4)Special Case Description
 
 *          Region Table
 
