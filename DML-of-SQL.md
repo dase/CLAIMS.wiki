@@ -11,17 +11,17 @@
 (2) Explanation
 
      expr_list：Specify the import data file path, you can enter multiple file paths, 
-     separated by commas. eg.“/home/imdb/data/table1”,”/home/imdb/data/table2”.
+     separated by commas. eg."/home/imdb/data/table1","/home/imdb/data/table2".
      
      The first column delimiter STRING specify only a character, if more than one 
-     character, take the first character.eg. ’\t’.
+     character, take the first character.eg. '\t'.
      
      The second column delimiter STRING specify only a character, if more than one 
-     character,take the first character. eg. ’\n’。
+     character,take the first character. eg. '\n'。
 
 (3) Example
 
-`LOAD TABLE a from “/home/imdb/table.csv” with ‘\t’,’\n’;`
+`LOAD TABLE a from "/home/imdb/table.csv" with '\t','\n';`
     
 ### 2. INSERT
 
