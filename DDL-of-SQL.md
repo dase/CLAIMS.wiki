@@ -22,7 +22,7 @@
 | String | Variable length strings    |    VARCHAR |
 |Date| 4 bytes date from “1400-01-01” to “9999-12-31”|   DATE  |
 | Time| 8 bytes time from “00:00:00.000000” to “23:59:59.999999”   |  TIME  |
-| DateTime |A combination of date and time type which costs 8 bytes to store. From “1400-01-01 00:00:00.000000” to “9999-12-31 23:59:59.999999”|  DATETIME |
+| DateTime |A combination of date and time type which costs 8 bytes to store. From “1400-01-01 00:00:00” to “9999-12-31 23:59:59”|  DATETIME |
 
 Example
 
