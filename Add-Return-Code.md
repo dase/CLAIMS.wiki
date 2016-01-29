@@ -1,5 +1,4 @@
 # Add Return Code
-@(how to contribute)[Return Code, Error Information]
 
 ##1. Naming
 According to constant names , return code names use a letter 'r' followed by words with upper case first letters.
@@ -18,14 +17,11 @@ e.x.
 /* errorno for SQL parser -1001 ~ -2000  */
 const int rInitSQLParserErr = -1001;
 const int rSQLParserErr = -1002;
-
 /* errorno for codegen -3001 ~ -4000 */
 const int rTestError = -3001;
-
 /* errorno for logical_operator -4001 ~ -5000*/
 const int rUninitializedJoinPolicy = -4001;
 const int rGeneratePlanContextFailed = -4002;
-
 /* errorno for physical_operator -5001 ~ -6000 */
 const int rGenerateSubPhyPlanFailed = -5001;
 const int rNoPartitionIdScan = -5002;
