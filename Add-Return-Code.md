@@ -1,8 +1,7 @@
 # Add Return Code
 
 ##1. Naming
-According to constant names , return code names use a letter 'r' followed by words with upper case first letters.
-e.x.
+According to constant names , return code names use a letter 'r' followed by words with upper case first letters.For example:
 ```  c++
 const int rOpenHdfsFileFail = -87;
 const int rReadDiskFileFail = -88;
@@ -25,6 +24,7 @@ const int rGeneratePlanContextFailed = -4002;
 /* errorno for physical_operator -5001 ~ -6000 */
 const int rGenerateSubPhyPlanFailed = -5001;
 const int rNoPartitionIdScan = -5002;
+
 ```
 ##3. Return Code Information
 Once you add a new return code number, you should add Return Code Message in file "./common/error_no.cpp | ./common/error_no.h" at the same time.
