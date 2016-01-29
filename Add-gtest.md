@@ -4,6 +4,8 @@
 Add header files path which has test cases into "./Test/gtest_main.cpp".
 ```c++
 #include "iterator/elastic_iterator_model_test.h"
+#include "../common/test/operate_test.h"
+#include "iterator/elastic_iterator_model_test.h"
 ```
 ##2. Add test case 
 
