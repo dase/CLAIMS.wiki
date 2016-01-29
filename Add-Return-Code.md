@@ -8,10 +8,12 @@ const int rReadDiskFileFail = -88;
 const int rOpenDiskFileFail = -89;
 ```
 > Note: When declaring a function please use RetCode as the function type. Because we have defined RetCode as int in file "./common/error_define.h".
+
 ##2. Code Number
 We have several types of error in file "./common/error_define.h". So please add return code number at the proper position.
 Besides, please ensure the  number and significance are not repeated.
-e.x.
+For example:
+
 ``` c++
 /* errorno for SQL parser -1001 ~ -2000  */
 const int rInitSQLParserErr = -1001;
@@ -26,14 +28,17 @@ const int rGenerateSubPhyPlanFailed = -5001;
 const int rNoPartitionIdScan = -5002;
 
 ```
+
 ##3. Return Code Information
 Once you add a new return code number, you should add Return Code Message in file "./common/error_no.cpp | ./common/error_no.h" at the same time.
 ``` c++
   DefineErrorAndMessage(rInvalidArgument, "Invalid argument");
   DefineErrorAndMessage(rArrayOutOfRange, "Array index out of range");
 ```
+
 ##4. Use macro definition
 We have defined some macro to help you to output log. 
+
 ```c++
 #define ELOG(ret, err_info)                                              \
   LOG(ERROR) << "[" << ret << ", " << CStrError(ret) << "] " << err_info \
