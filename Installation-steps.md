@@ -3,7 +3,9 @@
 
    (1) Compiler Requirement
 
-        GCC >= 4.7 and support c++11
+        GCC >= 4.8 
+        clang >= 3.5
+        support c++11
 
    (2) Operating System Requirement
 
