@@ -58,10 +58,11 @@
     Note: ./claimsserver -h can give you help, ./client ip port
 
 **Test**
-```
- ./test --ip 127.0.0.1 --port 10000 for test if you have tpc-h sf=1 data 
-and load it with partition=1.
-```
+
+    ./test --ip 127.0.0.1 --port 10000 for test if you have tpc-h sf=1 data 
+    and load it with partition=1.
+
+
 6. Uninstallation and Clean
  ```
     make distclean (at /.../CLAIMS/build/)
