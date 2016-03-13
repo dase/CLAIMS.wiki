@@ -3,7 +3,7 @@
 
     **NOTE:** the expressions and functions we supported now are limited!
 1. generate tpc-h data according to [manual](http://www.tpc.org/tpc_documents_current_versions/pdf/tpc-h_v2.17.1.pdf) and put the data in _tpc-h-data-dir_
-1. create table and load data from _tpc-h-data-dir, an example is at appendix0, data sf=1 and partition=1. 
+1. create table and load data from _tpc-h-data-dir_ , an example is at appendix0, data sf=1 and partition=1. 
 
     **NOTE:** Check CLAIMS is in local mode or hdfs mode, and the data_dir of CLAIMS should be a new one
 1. run CLAIMS, and input "show tables" at client to see tables are loaded successfully  
