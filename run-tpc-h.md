@@ -3,15 +3,15 @@
 
     **NOTE:** the expressions and functions we supported now are limited!
 1. generate tpc-h data according to [manual](http://www.tpc.org/tpc_documents_current_versions/pdf/tpc-h_v2.17.1.pdf) in _tpc-h-data-dir_, set sf=1
-1. create table and load data from _tpc-h-data-dir, an example is at appendix. 
+1. create table and load data from _tpc-h-data-dir, an example is at appendix0. 
 
-    **NOTE:** Check CLAIMS is in local mode of hdfs mode, and the data_dir of CLAIMS should be a new one
+    **NOTE:** Check CLAIMS is in local mode or hdfs mode, and the data_dir of CLAIMS should be a new one
 1. run CLAIMS, and input "show tables" at client to see tables are loaded successfully  
 1. run SQL of tpc-h
 
     **NOTE:** due to lack of some functions and some changes, we just support 1,3,5,6,10,12,17 now.
 
-**Appendix**
+**Appendix0**
 ```
 create table part(
 p_partkey bigint unsigned,
@@ -196,4 +196,175 @@ r_name,
 r_comment
 ) number = 1 partitioned on r_regionkey;
 load table region from "/home/imdb/rawData/tpch-raw-data/tpch_sf1/region.tbl" with '|','\n';
+```
+**Appendix1**
+```
+_SQL_1:_
+
+select
+	l_returnflag,
+	l_linestatus,
+	sum(l_quantity) as sum_qty,
+	sum(l_extendedprice) as sum_base_price,
+	sum(l_extendedprice * (1 - l_discount)) as sum_disc_price,
+	sum(l_extendedprice * (1 - l_discount) * (1 + l_tax)) as sum_charge,
+	avg(l_quantity) as avg_qty,
+	avg(l_extendedprice) as avg_price,
+	avg(l_discount) as avg_disc,
+	count(*) as count_order
+from
+	lineitem
+where
+	l_shipdate <= date_sub('1998-12-01', interval 77 day)
+group by
+	l_returnflag,
+	l_linestatus
+order by
+	l_returnflag,
+	l_linestatus;
+
+_SQL_3:_
+
+select
+	l_orderkey,
+	sum(l_extendedprice * (1 - l_discount)) as revenue,
+	o_orderdate,
+	o_shippriority
+from
+	customer,
+	orders,
+	lineitem
+where
+	c_mktsegment = 'HOUSEHOLD'
+	and c_custkey = o_custkey
+	and l_orderkey = o_orderkey
+	and o_orderdate < '1995-03-04'
+	and l_shipdate > '1995-03-04'
+group by
+	l_orderkey,
+	o_orderdate,
+	o_shippriority
+order by
+	revenue desc,
+	o_orderdate;
+
+_SQL_5:_
+
+select
+	n_name,
+	sum(l_extendedprice * (1 - l_discount)) as revenue
+from
+	customer,
+	orders,
+	lineitem,
+	supplier,
+	nation,
+	region
+where
+	c_custkey = o_custkey
+	and l_orderkey = o_orderkey
+	and l_suppkey = s_suppkey
+	and c_nationkey = s_nationkey
+	and s_nationkey = n_nationkey
+	and n_regionkey = r_regionkey
+	and r_name = 'AMERICA'
+	and o_orderdate >= '1993-01-01'
+	and o_orderdate < date_add('1993-01-01', interval 1 year)
+group by
+	n_name
+order by
+	revenue desc;
+
+_SQL_6:_
+
+select
+	sum(l_extendedprice * l_discount) as revenue
+from
+	lineitem
+where
+	l_shipdate >= '1993-01-01'
+	and l_shipdate < date_add('1993-01-01', interval 1 year)
+	and l_discount between 0.04 - 0.01 and 0.04 + 0.01
+	and l_quantity < 25;
+
+_SQL_10:_
+
+select
+	c_custkey,
+	c_name,
+	sum(l_extendedprice * (1 - l_discount)) as revenue,
+	c_acctbal,
+	n_name,
+	c_address,
+	c_phone,
+	c_comment
+from
+	customer,
+	orders,
+	lineitem,
+	nation
+where
+	c_custkey = o_custkey
+	and l_orderkey = o_orderkey
+	and o_orderdate >=  '1994-09-01'
+	and o_orderdate < date_add( '1994-09-01', interval 3 month)
+	and l_returnflag = 'R'
+	and c_nationkey = n_nationkey
+group by
+	c_custkey,
+	c_name,
+	c_acctbal,
+	c_phone,
+	n_name,
+	c_address,
+	c_comment
+order by
+	revenue desc;
+
+_SQL_12:_
+
+select
+	l_shipmode,
+	sum(case
+		when o_orderpriority = '1-URGENT'
+			or o_orderpriority = '2-HIGH'
+			then 1
+		else 0
+	end) as high_line_count,
+	sum(case
+		when o_orderpriority <> '1-URGENT'
+			and o_orderpriority <> '2-HIGH'
+			then 1
+		else 0
+	end) as low_line_count
+from
+	orders,
+	lineitem
+where
+	o_orderkey = l_orderkey
+	and l_shipmode in ('RAIL', 'MAIL')
+	and l_commitdate < l_receiptdate
+	and l_shipdate < l_commitdate
+	and l_receiptdate >=  '1997-01-01'
+	and l_receiptdate < date_add( '1997-01-01' , interval '1' year)
+group by
+	l_shipmode
+order by
+	l_shipmode;
+
+_SQL_17:_
+
+select
+	sum(l_extendedprice) / 7.0 as avg_yearly
+from
+	lineitem,
+	part,
+	(SELECT l_partkey AS agg_partkey, 0.2 * avg(l_quantity) AS avg_quantity FROM lineitem GROUP BY l_partkey) part_agg
+where
+	p_partkey = l_partkey
+	and agg_partkey = l_partkey
+	and p_brand = 'Brand#52'
+	and p_container = 'JUMBO JAR'
+	and l_quantity < avg_quantity;
+
 ```
