@@ -1,3 +1,7 @@
+1. Install the CLAIMS successfully
+1. Learn the DDL and DML of CLAIMS
+
+
 ```
 create table part(
 p_partkey bigint unsigned,
