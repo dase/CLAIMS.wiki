@@ -2,8 +2,8 @@
 1. Learn the DDL and DML of CLAIMS
 
     **NOTE:** the expressions and functions we supported now are limited!
-1. generate tpc-h data according to [manual](http://www.tpc.org/tpc_documents_current_versions/pdf/tpc-h_v2.17.1.pdf) in _tpc-h-data-dir_, set sf=1
-1. create table and load data from _tpc-h-data-dir, an example is at appendix0. 
+1. generate tpc-h data according to [manual](http://www.tpc.org/tpc_documents_current_versions/pdf/tpc-h_v2.17.1.pdf) and put the data in _tpc-h-data-dir_
+1. create table and load data from _tpc-h-data-dir, an example is at appendix0, data sf=1 and partition=1. 
 
     **NOTE:** Check CLAIMS is in local mode or hdfs mode, and the data_dir of CLAIMS should be a new one
 1. run CLAIMS, and input "show tables" at client to see tables are loaded successfully  
@@ -198,9 +198,9 @@ r_comment
 load table region from "/home/imdb/rawData/tpch-raw-data/tpch_sf1/region.tbl" with '|','\n';
 ```
 **Appendix1**
-```
-_SQL_1:_
 
+_SQL_1:_
+```
 select
 	l_returnflag,
 	l_linestatus,
@@ -222,9 +222,9 @@ group by
 order by
 	l_returnflag,
 	l_linestatus;
-
+```
 _SQL_3:_
-
+```
 select
 	l_orderkey,
 	sum(l_extendedprice * (1 - l_discount)) as revenue,
@@ -247,9 +247,9 @@ group by
 order by
 	revenue desc,
 	o_orderdate;
-
+```
 _SQL_5:_
-
+```
 select
 	n_name,
 	sum(l_extendedprice * (1 - l_discount)) as revenue
@@ -274,9 +274,9 @@ group by
 	n_name
 order by
 	revenue desc;
-
+```
 _SQL_6:_
-
+```
 select
 	sum(l_extendedprice * l_discount) as revenue
 from
@@ -286,9 +286,9 @@ where
 	and l_shipdate < date_add('1993-01-01', interval 1 year)
 	and l_discount between 0.04 - 0.01 and 0.04 + 0.01
 	and l_quantity < 25;
-
+```
 _SQL_10:_
-
+```
 select
 	c_custkey,
 	c_name,
@@ -320,9 +320,9 @@ group by
 	c_comment
 order by
 	revenue desc;
-
+```
 _SQL_12:_
-
+```
 select
 	l_shipmode,
 	sum(case
@@ -351,9 +351,9 @@ group by
 	l_shipmode
 order by
 	l_shipmode;
-
+```
 _SQL_17:_
-
+```
 select
 	sum(l_extendedprice) / 7.0 as avg_yearly
 from
