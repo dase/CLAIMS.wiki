@@ -1,7 +1,7 @@
 1. Install the CLAIMS successfully
 1. Learn the DDL and DML of CLAIMS
 
-    **NOTE: **the expressions and functions we supported now are limited!
+    **NOTE:** the expressions and functions we supported now are limited!
 1. generate tpc-h data according to [manual](http://www.tpc.org/tpc_documents_current_versions/pdf/tpc-h_v2.17.1.pdf) in _tpc-h-data-dir_, set sf=1
 1. create table and load data from _tpc-h-data-dir, an example is at appendix. 
 
