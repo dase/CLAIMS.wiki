@@ -44,7 +44,7 @@
  ```
 4. Configure
 
-    Default configure file at /CLAIMS/conf/config, **please set the path for data and catalog! and do not forget change ip。**
+    Default configure file at /CLAIMS/conf/config, **please set the path for data and catalog! and do not forget change ip。** please see [[Configure]].
 
 5. Run and Test
  ```   
