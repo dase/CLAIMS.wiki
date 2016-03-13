@@ -7,7 +7,7 @@
 
     **NOTE:** Check CLAIMS is in local mode or hdfs mode, and the data_dir of CLAIMS should be a new one
 1. run CLAIMS, and input "show tables" at client to see tables are loaded successfully  
-1. run SQL of tpc-h
+1. run SQL of tpc-h, the sql are at appendix1
 
     **NOTE:** due to lack of some functions and some changes, we just support 1,3,5,6,10,12,17 now.
 
