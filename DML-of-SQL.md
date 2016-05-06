@@ -52,7 +52,7 @@
 (1) Format
 
          SELECT [ALL | DISTINCT] select_list [AS other_name]  
-         FROM table_name | join_table
+         FROM table_name | join_table | subquery as other_name
          [WHERE where_conditions]
          [GROUP BY group_by_list]
          [HAVING search_conditions] 
