@@ -144,7 +144,7 @@ and "having" if the expression is referred here.
 | 5|2|
 | 2|3|
 | 4|4|
-Explanation:  regionkey%5 must declare a alias in select_list like regionkey, in group by use regionkey to refer.
+Explanation:  regionkey%5 must be aliased in select_list (regionkey), and refer to the alias in group by and order by.
 
 **(2) join**
 
