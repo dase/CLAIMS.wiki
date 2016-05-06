@@ -165,3 +165,7 @@ from nation join region on nation.regionkey = region.regionkey;`
 |KENYA|Africa|
 | JORDAN|Middle|
 |INDIA|Asia|
+
+**(2) SUBQUERY**
+
+just support subquery in FROM clause now.
