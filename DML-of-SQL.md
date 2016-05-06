@@ -121,12 +121,19 @@
 
 **(1) aggregation function and group by** 
        
-if "select_list" exist aggregation function（SUM()，COUNT()，AVG()，MAX()，MIN() and COUNT(*),
-Then the non-aggregation function attribute columns exist in "select_list" are a subset of 
-the attribute columns in "groupby_list".If a expression in "groupby_list",and it also appear in  "select_list",then this expression must use alias in "select_list",and use this alias in "orderby"
-and "having" refer to this expression. "groupby" expression mathematical operation.
+if aggregation function（SUM()，COUNT()，AVG()，MAX()，MIN() and COUNT(*)) appears in "select_list",
+Then the non-aggregation function expression which also exists in "select_list" is a subset of 
+the expressions in "groupby_list".
 
-`select max(nationkey),regionkey%5 as regionkey from nation group by regionkey;`
+`"select count(*) from nation group by nationkey;" is OK`
+
+`"select count(*), name from nation group by nationkey;" isn't OK, because 'name' doesn't appear in "group by"`
+
+
+If there is a expression (not a single column) in "groupby_list", and it also appears in "select_list", "ordeyby", or in "having", then the expression must be aliased in "select_list", and use the alias in "orderby"
+and "having" if the expression is referred here. 
+
+`select max(nationkey),regionkey%5 as regionkey from nation group by regionkey order by regionkey;`
 
 **Result**
 
@@ -141,7 +148,9 @@ Explanation:  regionkey%5 must declare a alias in select_list like regionkey, in
 
 **(2) join**
 
-join connection can be divided into inner join and outer join.outer join can be divided into left outer join and right outer join and full outer join.After the two tables join, you can use "ON specified condition"to filter.Currently ,CLAIMS support " Ta join Tb  [ON condition]" support equal join and corss join。 
+just support equal join and cross join now!
+
+After the two tables join, you can use "ON specified condition"to filter.Currently ,CLAIMS support " Ta join Tb  [ON condition]" 。 
 
 `select nation.name,region.name  
 from nation join region on nation.regionkey = region.regionkey;` 
