@@ -66,8 +66,8 @@
 | ALL \| DISTINCT       | In the database table may contain duplicate values. Designated "DISTINCT", in the same row on the query results show only one line; specify "ALL", then list all of the line; not specified, the default is "ALL".    |Does not support now  | 
 | select_list      | Lists the column name or expression to query, use the "," separated,use "*" present all columns   |See more details about expression in 3.3 Expression Support Sheet |
 | AS other_name    |Optionally, rename the output field |   Aliases can be used in the having and order by  |
-| FROM table_name \| join_table |Required,specify the table which be read data,support join between tables|   Does not support 'using' in join. if table_name is a subquery, then it should be aliased.  |
-| WHERE where_conditions |optional, WHERE clause for filtering condition | query results only contain the tuple meets the conditions|
+| FROM table_name \| join_table |Required,specify the table which be read data,support join between tables|   Does not support 'using' in join. If table_name is a subquery, then it should be aliased.  |
+| WHERE where_conditions |Optional, WHERE clause for filtering condition | Query results only contains the tuple meets the conditions|
 | GROUP BY group_by_list  | for Subtotals      |If it is expression, and appear in the select list, ORDER BY clause, or HAVING clause, then the expression must have aliases in select_list, and must be referred the alias in ORDER BY, HAVING clause if needed |
 |HAVING search_conditions | HAVING clause is similar to the WHERE clause, but the HAVING clause can use aggregate functions (such as SUM, AVG, etc.), there is the GROUP By clause as prerequisite.|  |
 |ORDER BY order_list [ASC \| DESC] |For ascending (ASC) or descending (DESC) display the query results. When you do not specify ASC or DESC, the default is ASC.|   order_list only specific properties, does not support digital|
@@ -121,7 +121,7 @@
 
 **(1) aggregation function and group by** 
        
-if aggregation function（SUM()，COUNT()，AVG()，MAX()，MIN() and COUNT(*)) appears in "select_list",
+If aggregation function（SUM()，COUNT()，AVG()，MAX()，MIN() and COUNT(*)) appears in "select_list".
 Then the non-aggregation function expression which also exists in "select_list" is a subset of 
 the expressions in "groupby_list".
 
@@ -168,4 +168,4 @@ from nation join region on nation.regionkey = region.regionkey;`
 
 **(2) SUBQUERY**
 
-just support subquery in FROM clause now.
+Just support subquery in FROM clause now.
