@@ -68,7 +68,7 @@
 | AS other_name    |Optionally, rename the output field |   Aliases can be used in the having and order by  |
 | FROM table_name \| join_table |Required,specify the table which be read data,support join between tables|   Does not support 'using' in join. If table_name is a subquery, then it should be aliased.  |
 | WHERE where_conditions |Optional, WHERE clause for filtering condition | Query results only contains the tuple meets the conditions|
-| GROUP BY group_by_list  | for Subtotals      |If it is expression, and appear in the select list, ORDER BY clause, or HAVING clause, then the expression must have aliases in select_list, and must be referred the alias in ORDER BY, HAVING clause if needed |
+| GROUP BY group_by_list  | for Subtotals      |If an expression appears in the select list, ORDER BY or HAVING clause, then it must has aliase in select_list.And ORDER BY, HAVING clause must uses the alias if needed. |
 |HAVING search_conditions | HAVING clause is similar to the WHERE clause, but the HAVING clause can use aggregate functions (such as SUM, AVG, etc.), there is the GROUP By clause as prerequisite.|  |
 |ORDER BY order_list [ASC \| DESC] |For ascending (ASC) or descending (DESC) display the query results. When you do not specify ASC or DESC, the default is ASC.|   order_list only specific properties, does not support digital|
 | [LIMIT [offset,] row_count ] | Forced SELECT statement returns the specified number of records. LIMIT accept one or two digits natural numbers constant parameters, the offset (the default is 0), the maximum number  |  |
