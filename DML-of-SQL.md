@@ -151,7 +151,7 @@ Explanation:  regionkey%5 must be aliased in select_list (regionkey), and refer 
 There are two kinds of join -- inner join and outer join. And outer join includes left, right and full outer join.
 
 You can use "ON" to specify join condition.Currently ,CLAIMS supports " Table1 [LEFT|RIGHT|FULL[OUTER]] join Table2  [ON condition]" . 
-> **Note: CLAIMS only supports outer join under equal join condition.
+> **Note:** CLAIMS only supports outer join under equal join condition.
 
 `select nation.name,region.name  
 from nation join region on nation.regionkey = region.regionkey;` 
