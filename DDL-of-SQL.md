@@ -55,3 +55,17 @@ Example
 `CREATE PROJECTION ON test1（a, b, c）partitioned on a;`
 
 `CREATE PROJECTION ON test1(a, b, c) number  = 3 partitioned on a;`
+
+
+###  DROP TABLE
+
+(This statement can delete one or several tables from database.)
+
+1. Format
+
+   DROP TABLE talbe_name [, table_name] ...
+
+Example
+
+`DROP TABLE Nation, Region; `
+
