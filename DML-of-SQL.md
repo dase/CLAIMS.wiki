@@ -133,18 +133,17 @@ the expressions in "groupby_list".
 If there is a expression (not a single column) in "groupby_list", and it also appears in "select_list", "ordeyby", or in "having", then the expression must be aliased in "select_list", and use the alias in "orderby"
 and "having" if the expression is referred here. 
 
-`select max(nationkey),regionkey%5 as regionkey from nation group by regionkey order by regionkey;`
+`select max(nationkey),regionkey%3 as region from nation group by region order by region;`
 
 **Result**
 
-|max(nationkey)|regionkey |
+|max(nationkey)|region |
 | :-------------: |:-----------------------------------:|
 | 3|0|
-| 1|1|
+| 4|1|
 | 5|2|
-| 2|3|
-| 4|4|
-Explanation:  regionkey%5 must be aliased in select_list (regionkey), and refer to the alias in group by and order by.
+
+Explanation:  regionkey%3 must be aliased in select_list (region), and refer to the alias in group by and order by.
 
 **(2) join**
 
@@ -166,6 +165,6 @@ from nation join region on nation.regionkey = region.regionkey;`
 | JORDAN|Middle|
 |INDIA|Asia|
 
-**(2) SUBQUERY**
+**(3) SUBQUERY**
 
 Just support subquery in FROM clause now.
