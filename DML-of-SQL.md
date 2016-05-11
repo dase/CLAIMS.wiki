@@ -168,3 +168,13 @@ from nation join region on nation.regionkey = region.regionkey;`
 **(3) SUBQUERY**
 
 Just support subquery in FROM clause now.
+
+### 4.DELETE
+(This statement is used to delete one or several records from a table. And it will return how many records have been deleted.)
+
+(1) Format
+    DELETE FROM table_name WHERE where_clause;
+
+(2) Example
+    `DELETE FROM REGION WHERE region.name = ‘Asia’;`
+
