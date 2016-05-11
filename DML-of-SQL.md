@@ -173,8 +173,10 @@ Just support subquery in FROM clause now.
 (This statement is used to delete one or several records from a table. And it will return how many records have been deleted.)
 
 (1) Format
-    DELETE FROM table_name WHERE where_clause;
+
+    `DELETE FROM table_name WHERE where_clause;`
 
 (2) Example
+
     `DELETE FROM REGION WHERE region.name = ‘Asia’;`
 
