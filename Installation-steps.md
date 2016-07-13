@@ -24,10 +24,10 @@
  ```    
     cd Thirdparty
 
-    ./Thirdpatry.sh
+    ./Thirdpatry_Install.sh
  ```
-2. Initialize git and git clone CLAIMS
-
+2. Initialize git and git clone CLAIMS( checkout to latest version)
+     git checkout for_auto_test 
 3. Compilation and Installation
  ```
     ./build.sh init
