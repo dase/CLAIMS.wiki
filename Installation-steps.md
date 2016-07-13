@@ -14,7 +14,7 @@
 
 1. Install third party library packages
 
-    (1) Download [third party library packages](http://dase.ecnu.edu.cn/claims/download/Thirdparty.tar.gz), and put it in you home folder;
+    (1) Download [third party library packages](http://pan.baidu.com/s/1qY3Wsvq), and put it in you home folder;
 
     (2) uncompression the Thirdparty.tar.gz and read the README of the folder
  ```
