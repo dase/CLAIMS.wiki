@@ -14,7 +14,7 @@
 
 1. Install third party library packages
 
-    (1) Download [third party library packages](http://pan.baidu.com/s/1qY3Wsvq), and put it in you home folder;
+    (1) Download [third party library packages](http://pan.baidu.com/s/1boQ1nqR), and put it in you home folder;
 
     (2) uncompression the Thirdparty.tar.gz and read the README of the folder
  ```
@@ -24,10 +24,12 @@
  ```    
     cd Thirdparty
 
-    ./Thirdpatry_Install.sh
+    ./Thirdparty_Install.sh
  ```
 2. Initialize git and git clone CLAIMS( checkout to latest version)
-     git checkout for_auto_test 
+
+
+     eg. git checkout for_auto_test 
 3. Compilation and Installation
  ```
     ./build.sh init
@@ -36,7 +38,7 @@
 
     cd build
 
-    ../configure --prefix=/.../CLAIMS/build/
+    ../configure --prefix=/.../CLAIMS/build/  (The absolute path of build folder)
 
     make -j4
 
