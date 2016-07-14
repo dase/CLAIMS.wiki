@@ -20,11 +20,14 @@
  ```
      tar -xzvf Thirdparty.tar.gz 
  ```
-    (3) run the shell 
+    (3) run the shell  
+        Attention: Install process will ask you to write claims_home. 
  ```    
     cd Thirdparty
 
-    ./Thirdparty_Install.sh
+    ./Install.sh
+
+    enter 1
  ```
 2. Initialize git and git clone CLAIMS( checkout to latest version)
  ```
@@ -33,6 +36,15 @@
      git clone git@github.com:dase/CLAIMS.git
 
      git checkout for_auto_test 
+
+ ```
+    Maybe you need to add claims_home in ~/.bashrc file. if you forget enter claims_home in (3) step.
+ ``` 
+    vi ~/.bashrc
+
+    add "export CLAIMS_HOME=/usr/claims/Desktop/git/CLAIMS"
+       
+    source ~/.bashrc
  ```
 3. Compilation and Installation
  ```
