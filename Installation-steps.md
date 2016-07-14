@@ -21,7 +21,7 @@
      tar -xzvf Thirdparty.tar.gz 
  ```
     (3) run the shell  
-        Attention: Install process will ask you to write claims_home. 
+        Attention: Install process will ask you to write claims_home. (claims_home means the absolute path of CLAIMS folder)
  ```    
     cd Thirdparty
 
