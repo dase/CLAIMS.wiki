@@ -51,6 +51,15 @@
 4. Configure
 
     Default configure file at /CLAIMS/conf/config, **please set the path for data and catalog! and do not forget change ip。** please see [[Configure]].
+    
+     **In standalone mode**
+    you just need set data directory.
+    
+         eg. data="/home/claims/Desktop/data/"  
+
+    **Do not forget the slash at the end of it.** 
+     
+         data="/home/claims/Desktop/data" is wrong example
 
 5. Run and Test
  ```   
