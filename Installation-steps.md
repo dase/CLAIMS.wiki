@@ -27,9 +27,13 @@
     ./Thirdparty_Install.sh
  ```
 2. Initialize git and git clone CLAIMS( checkout to latest version)
+ ```
+     git init
 
+     git clone git@github.com:dase/CLAIMS.git
 
-     eg. git checkout for_auto_test 
+     git checkout for_auto_test 
+ ```
 3. Compilation and Installation
  ```
     ./build.sh init
