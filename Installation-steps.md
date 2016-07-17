@@ -14,11 +14,11 @@
 
 1. Install third party library packages
 
-    (1) Download [third party library packages](http://pan.baidu.com/s/1boQ1nqR), and put it in you home folder;
+    (1) Download [third party library packages](http://pan.baidu.com/s/1gfsdCmJ), and put it in you home folder;
 
-    (2) uncompression the Thirdparty.tar.gz and read the README of the folder
+    (2) uncompression the thirdparty_lib.tar.gz and read the README of the folder
  ```
-     tar -xzvf Thirdparty.tar.gz 
+     tar -xzvf thirdparty_lib.tar.gz 
  ```
     (3) run the shell  
         Attention: Install process will ask you to write claims_home. (claims_home means the absolute path of CLAIMS folder)
@@ -28,6 +28,12 @@
     ./Install.sh
 
     enter 1
+    (if your gcc or cmake version is old, you can go to gcctools folder )
+    
+    ./gcctools.sh  
+    (if you lack automake, autoconf, libtoos or m4. you can go to autotools folder )
+    
+    ./autotools.sh
  ```
 2. Initialize git and git clone CLAIMS( checkout to latest version)
  ```
@@ -106,3 +112,29 @@
     (3)在make -j4 步骤时会出现can't find Theron.h 问题
 
     出现此问题的主要原因是在执行Thirdpatry时,#Theron-5.01.01 install下的make -j4 xs=on mode=debug没有执行，只需要cd Theron-5.01.01下 输入 make -j4 xs=on mode=debug即可
+
+   （4）遇到 'gets' undeclared here (not in a function)问题
+       使用 find -name stdio.h  然后将 stdio.h 中
+    ``` 
+     _GL_WARN_ON_USE (gets, "gets is a security hole - use fgets instead");
+    ``` 
+    改为
+    ```      
+     #if defined(__GLIBC__) && !defined(__UCLIBC__) && !__GLIBC_PREREQ(2, 16)
+     _GL_WARN_ON_USE (gets, "gets is a security hole - use fgets instead");
+     #endif
+    ``` 
+   （5）安装autoconf时遇到 Can't locate Data/Dumper.pm in @INC (@INC contains: ../lib /usr/local/lib64/perl5  	/usr/local/share/perl5 ...,是由于perl环境问题，请下载并安装。可使用 
+    ``` 
+    wget http://www.cpan.org/src/5.0/perl-5.16.1.tar.gz
+    tar -xzf perl-5.16.1.tar.gz
+    cd perl-5.16.1
+    make
+    make test
+    make install
+    ``` 
+    (6) 编译安装CLAIMS时遇到 readline/readline.h: No such file or directory问题（缺少libreadline-dev依赖包）
+        使用
+    ```  
+    yum install readline-devel  
+    ``` 
