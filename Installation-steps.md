@@ -23,10 +23,9 @@
     (3) run the shell  
         Attention: Install process will ask you to write claims_home. (claims_home means the absolute path of CLAIMS folder)
  ```    
-    cd Thirdparty
+    cd thirdparty_lib/thirdparty
 
     ./Install.sh
-
     enter 1
     (if your gcc or cmake version is old, you can go to gcctools folder )
     
