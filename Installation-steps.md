@@ -14,7 +14,7 @@
 
 1. Install third party library packages
 
-    (1) Download [third party library packages](http://pan.baidu.com/s/1gfsdCmJ), and put it in you home folder;
+    (1) Download [third party library packages](http://pan.baidu.com/s/1gfsdCmJ), and put it in your home folder;
 
     (2) uncompression the thirdparty_lib.tar.gz and read the README of the folder
  ```
@@ -25,7 +25,7 @@
  ```    
     cd thirdparty_lib/thirdparty
 
-    ./Install.sh
+    ./install.sh
     enter 1
     (if your gcc or cmake version is old, you can go to gcctools folder )
     
@@ -77,7 +77,7 @@
     **Do not forget the slash at the end of it.** 
      
          data="/home/claims/Desktop/data" is wrong example
-
+                                      
 5. Run and Test
  ```   
     cd /.../CLAIMS/build/bin/
