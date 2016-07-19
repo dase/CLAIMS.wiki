@@ -142,3 +142,7 @@
         1).修改/Hadoop/conf/hadoop-env.sh
 
         2).添加export JAVA_HOME="/home/.../thirdparty/jdk1.7.0_71"(根据本地路径的不同而设置)
+    (8) 在编译时出现 cannot find -lboost_serialization -lboost_datetime 问题(找不到连接库)。
+    ```
+       sudo cp $BOOST_HOME/stage/lib/* /usr/local/lib
+    ```
