@@ -14,7 +14,7 @@
 
 1. Install third party library packages
 
-    (1) Download [third party library packages](http://pan.baidu.com/s/1gfsdCmJ), and put it in your home folder;
+    (1) Download [third party library packages](http://pan.baidu.com/s/1i5Aq78h), and put it in your home folder;
 
     (2) uncompression the thirdparty_lib.tar.gz and read the README of the folder
  ```
@@ -27,10 +27,8 @@
 
     ./install.sh
     enter 1
-    (if your gcc or cmake version is old, you can go to gcctools folder )
     
-    ./gcctools.sh  
-    (if you lack automake, autoconf, libtoos or m4. you can go to autotools folder )
+    (autotool folder provide all needed packages for centos7 to build claims )
     
     ./autotools.sh
  ```
@@ -142,7 +140,9 @@
         1).修改/Hadoop/conf/hadoop-env.sh
 
         2).添加export JAVA_HOME="/home/.../thirdparty/jdk1.7.0_71"(根据本地路径的不同而设置)
-    (8) 在编译时出现 cannot find -lboost_serialization -lboost_datetime 问题(找不到连接库)。
+    (8) 在编译时出现 cannot find -lboost_serialization -lboost_datetime 问题(找不到连接库)，其他的连接库只需根据连接错误提示到thirdparty中的install.sh脚本步骤手动安装一边后，拷贝到/usr/local/lib 目录中。
     ```
        sudo cp $BOOST_HOME/stage/lib/* /usr/local/lib
+
+       sudo ldconfig
     ```
