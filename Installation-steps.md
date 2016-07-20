@@ -22,15 +22,19 @@
  ```
     (3) run the shell  
         Attention: Install process will ask you to write claims_home. (claims_home means the absolute path of CLAIMS folder)
- ```    
-    cd thirdparty_lib/thirdparty
-
-    ./install.sh
-    enter 1
+ ```
+    cd thirdparty_lib
     
     (autotool folder provide all needed packages for centos7 to build claims )
     
+    cd autotools
+
     ./autotools.sh
+
+    cd ../thirdparty
+
+    ./install.sh
+    enter 1
  ```
 2. Initialize git and git clone CLAIMS( checkout to latest version)
  ```
