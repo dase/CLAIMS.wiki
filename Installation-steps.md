@@ -14,7 +14,7 @@
 
 1. Install third party library packages
 
-    (1) Download [third party library packages](https://pan.baidu.com/s/1dEZltmx), and put it in your home folder;
+    (1) Download [third party library packages](https://pan.baidu.com/s/1dERdPN7), and put it in your home folder;
 
     (2) uncompression the thirdparty_lib.tar.gz and read the README of the folder
  ```
