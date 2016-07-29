@@ -103,18 +103,11 @@
  ```
 7. FAQ:
 
-    (1) 运行时 Theron报错 "Check network is enable...."
-
-    出现这一问题的主要原因是：Theron没法通过制定的ip和port连接目标endpoint。如果是在集群上运行出现这一错误，要主看查看自己程序运行时的配置文件路径中的端口段是否与别人重复。此外，还需要排除自己没有未关闭的Claims程序（未关闭的话，会占用端口）。防火墙未关闭也是一个潜在的原因。 本地调试运行是，要修改两个配置文件中的ip地址为本机的ip。
-
-    (2) 链接是出现undefined reference to `boost::archive::archive_exception::archive_exception()'./demo.o: In  function `void boost::archive 类似错误。
+    (1) 链接是出现undefined reference to `boost::archive::archive_exception::archive_exception()'./demo.o: In  function `void boost::archive 类似错误。
     该错误表现为缺少动态链接库。但可能是由于未include正确的boost头文件导致的。在编译的include设置中添加如下路径：/home/imdb/supports/boost_1_53_0
     
-    (3)在make -j4 步骤时会出现can't find Theron.h 问题
 
-    出现此问题的主要原因是在执行Thirdpatry时,#Theron-5.01.01 install下的make -j4 xs=on mode=debug没有执行，只需要cd Theron-5.01.01下 输入 make -j4 xs=on mode=debug即可
-
-   （4）遇到 'gets' undeclared here (not in a function)问题
+   （2）遇到 'gets' undeclared here (not in a function)问题
        使用 find -name stdio.h  然后将 stdio.h 中
     ``` 
      _GL_WARN_ON_USE (gets, "gets is a security hole - use fgets instead");
@@ -125,28 +118,8 @@
      _GL_WARN_ON_USE (gets, "gets is a security hole - use fgets instead");
      #endif
     ``` 
-   （5）安装autoconf时遇到 Can't locate Data/Dumper.pm in @INC (@INC contains: ../lib /usr/local/lib64/perl5  	/usr/local/share/perl5 ...,是由于perl环境问题，请下载并安装。可使用 
-    ``` 
-    wget http://www.cpan.org/src/5.0/perl-5.16.1.tar.gz
-    tar -xzf perl-5.16.1.tar.gz
-    cd perl-5.16.1
-    make
-    make test
-    make install
-    ``` 
-    (6) 编译安装CLAIMS时遇到 readline/readline.h: No such file or directory问题（缺少libreadline-dev依赖包）
-        使用
-    ```  
-    yum install readline-devel  
-    ``` 
-    (7) Error: JAVA_HOME is not set.
+    (3) Error: JAVA_HOME is not set.
 
         1).修改/Hadoop/conf/hadoop-env.sh
 
         2).添加export JAVA_HOME="/home/.../thirdparty/jdk1.7.0_71"(根据本地路径的不同而设置)
-    (8) 在编译时出现 cannot find -lboost_serialization -lboost_datetime 问题(找不到连接库)，其他的连接库只需根据连接错误提示到thirdparty中的install.sh脚本步骤手动安装一边后，拷贝到/usr/local/lib 目录中。
-    ```
-       sudo cp $BOOST_HOME/stage/lib/* /usr/local/lib
-
-       sudo ldconfig
-    ```
