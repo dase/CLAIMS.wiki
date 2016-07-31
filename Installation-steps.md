@@ -14,26 +14,19 @@
 
 1. Install third party library packages
 
-    (1) Download [third party library packages](https://pan.baidu.com/s/1dERdPN7), and put it in your home folder;
+    (1) Download [third party library packages](https://pan.baidu.com/s/1pLpgusr), and put it in your home folder;
 
-    (2) uncompression the thirdparty_lib.tar.gz and read the README of the folder
+    (2) uncompression the thirdparty.tar.gz and read the README of the folder
  ```
-     tar -xzvf thirdparty_lib.tar.gz 
+     tar -xzvf thirdparty.tar.gz 
  ```
     (3) run the shell  
         Attention: Install process will ask you to write claims_home. (claims_home means the absolute path of CLAIMS folder)
  ```
-    cd thirdparty_lib
-    
-    (autotool folder provide all needed packages for centos7 to build claims )
-    
-    cd autotools
+    cd thirdparty
+  
+    ./install
 
-    ./autotools.sh
-
-    cd ../thirdparty
-
-    ./install.sh
     enter 1
  ```
 2. Initialize git and git clone CLAIMS( checkout to latest version)
@@ -55,17 +48,9 @@
  ```
 3. Compilation and Installation
  ```
-    ./build.sh init
-
-    mkdir build
-
-    cd build
-
-    ../configure --prefix=/.../CLAIMS/build/  (The absolute path of build folder)
-
-    make -j4
-
-    make install
+    cd $CLAIMS_HOME
+    
+    ./sbin/1-compile.sh
  ```
 4. Configure
 
@@ -103,22 +88,7 @@
  ```
 7. FAQ:
 
-    (1) 链接是出现undefined reference to `boost::archive::archive_exception::archive_exception()'./demo.o: In  function `void boost::archive 类似错误。
-    该错误表现为缺少动态链接库。但可能是由于未include正确的boost头文件导致的。在编译的include设置中添加如下路径：/home/imdb/supports/boost_1_53_0
-    
-
-   （2）遇到 'gets' undeclared here (not in a function)问题
-       使用 find -name stdio.h  然后将 stdio.h 中
-    ``` 
-     _GL_WARN_ON_USE (gets, "gets is a security hole - use fgets instead");
-    ``` 
-    改为
-    ```      
-     #if defined(__GLIBC__) && !defined(__UCLIBC__) && !__GLIBC_PREREQ(2, 16)
-     _GL_WARN_ON_USE (gets, "gets is a security hole - use fgets instead");
-     #endif
-    ``` 
-    (3) Error: JAVA_HOME is not set.
+    (1) Error: JAVA_HOME is not set.
 
         1).修改/Hadoop/conf/hadoop-env.sh
 
