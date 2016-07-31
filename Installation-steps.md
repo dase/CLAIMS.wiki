@@ -50,7 +50,15 @@
  ```
     cd $CLAIMS_HOME
     
-    ./sbin/1-compile.sh
+    ./build.sh init
+    
+    mkdir install
+     
+    cd install
+    
+    ../configure
+
+    make -j4    
  ```
 4. Configure
 
