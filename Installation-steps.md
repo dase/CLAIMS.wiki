@@ -98,6 +98,6 @@
 
     (1) Error: JAVA_HOME is not set.
 
-        1).修改/Hadoop/conf/hadoop-env.sh
+        1).change /Hadoop/conf/hadoop-env.sh
 
-        2).添加export JAVA_HOME="/home/.../thirdparty/jdk1.7.0_71"(根据本地路径的不同而设置)
+        2).add export JAVA_HOME="/home/.../thirdparty/jdk1.7.0_71"(the path in you machine)
