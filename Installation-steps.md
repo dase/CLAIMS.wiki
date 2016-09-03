@@ -100,4 +100,4 @@
 
         1).change /Hadoop/conf/hadoop-env.sh
 
-        2).add export JAVA_HOME="/home/.../thirdparty/jdk1.7.0_71"(the path in you machine)
+        2).add export JAVA_HOME="/home/.../thirdparty/jdk1.7.0_71"(the path in your machine)
