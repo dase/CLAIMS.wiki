@@ -8,7 +8,7 @@ CLAIMS is an open source system for concurrent data ingestion & data analysis ru
 
 ### 2. Roadmap
 
-* Planned for late 2015 
+* Planned for late 2016 
 
     * add data injection
 
