@@ -20,7 +20,7 @@
 
     (2) uncompression the thirdparty.tar.gz and read the README of the folder
  ```
-     tar -xzvf thirdparty_1.tar.gz(uncompleted version)
+     tar -xzvf thirdparty_1.tar.gz(completed version)
 
      or      
 
