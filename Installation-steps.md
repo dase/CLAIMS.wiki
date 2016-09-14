@@ -14,11 +14,17 @@
 
 1. Install third party library packages
 
-    (1) Download [third party library packages](https://pan.baidu.com/s/1nvliXYh), and put it in your home folder;
+    (1) Download third party library packages [complete version](https://pan.baidu.com/s/1eSI7vbG) or [uncompleted version](https://pan.baidu.com/s/1nvliXYh), and put it in your home folder;
+
+     And we recommand you download complete version.(umcompleted version need to download some lib from source)
 
     (2) uncompression the thirdparty.tar.gz and read the README of the folder
  ```
-     tar -xzvf thirdparty.tar.gz 
+     tar -xzvf thirdparty_1.tar.gz(uncompleted version)
+
+     or      
+
+     tar -xzvf thirdparty.tar.gz(uncompleted version)
  ```
     (3) run the shell  
         Attention: Install process will ask you to write claims_home. (claims_home means the absolute path of CLAIMS folder)
