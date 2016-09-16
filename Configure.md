@@ -11,23 +11,22 @@ fi
  
 ###############CLAIMS ENVIRONMENT BEGIN###############
 CLASSPATH=
-export JAVA_HOME=/home/claims/Desktop/thirdparty_lib/thirdparty/jdk1.7.0_71
+export JAVA_HOME=/home/claims/Desktop/thirdparty/jdk1.7.0_71
 export JRE_HOME=$JAVA_HOME/jre
 export PATH=$JAVA_HOME/bin:$JRE_HOME/bin:$PATH
 export CLASSPATH=.:$JAVA_HOME/lib:$JRE_HOME/lib:$CLASSPATH
 export LD_LIBRARY_PATH=$JAVA_HOME/jre/lib/amd64/server:$LD_LIBRARY_PATH
-export HADOOP_HOME=/home/claims/Desktop/thirdparty_lib/thirdparty/hadoop-2.7.1
+export HADOOP_HOME=/home/claims/Desktop/thirdparty/hadoop-2.7.1
 export PATH=$HADOOP_HOME/bin:$PATH
 export CLASSPATH=`sudo $HADOOP_HOME/bin/hadoop classpath --glob`:$CLASSPATH
 export LD_LIBRARY_PATH=$HADOOP_HOME/lib/native:$LD_LIBRARY_PATH
-export BOOST_HOME=/home/claims/Desktop/thirdparty_lib/thirdparty/boost_1_53_0
+export BOOST_HOME=/home/claims/Desktop/thirdparty/boost_1_53_0
 export LD_LIBRARY_PATH=$BOOST_HOME/stage/lib:$LD_LIBRARY_PATH
-export THERON_HOME=/home/claims/Desktop/thirdparty_lib/thirdparty/Theron-5.01.01
-export GTEST_HOME=/home/claims/Desktop/thirdparty_lib/thirdparty/gtest-1.7.0
-export GLOG_HOME=/home/claims/Desktop/thirdparty_lib/thirdparty/glog-0.3.3
+export GTEST_HOME=/home/claims/Desktop/thirdparty/gtest-1.7.0
+export GLOG_HOME=/home/claims/Desktop/thirdparty/glog-0.3.3
 export CLAIMS_HOME=/home/claims/git/CLAIMS
 export PATH=$CLAIMS_HOME/install/bin/:$PATH
-export CAF_HOME=/home/claims/Desktop/thirdparty_lib/thirdparty/actor-framework
+export CAF_HOME=/home/claims/Desktop/thirdparty/actor-framework
 export LD_LIBRARY_PATH=$CAF_HOME/build/lib:$LD_LIBRARY_PATH
 ###############CLAIMS ENVIRONMENT END###############
 ```
