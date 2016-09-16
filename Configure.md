@@ -9,44 +9,27 @@ if [ -f /etc/bashrc ]; then
 	. /etc/bashrc
 Fi
  
-# User specific aliases and functions
-#set java
-export JAVA_HOME=/home/claims/java/jdk1.7.0_45
+###############CLAIMS ENVIRONMENT BEGIN###############
+CLASSPATH=
+export JAVA_HOME=/home/claims/Desktop/thirdparty_lib/thirdparty/jdk1.7.0_71
+export JRE_HOME=$JAVA_HOME/jre
 export PATH=$JAVA_HOME/bin:$JRE_HOME/bin:$PATH
-export JRE_HOME=/home/claims/java/jdk1.7.0_45/jre
 export CLASSPATH=.:$JAVA_HOME/lib:$JRE_HOME/lib:$CLASSPATH
-#set hadoop
-export HADOOP_HOME=/home/claims/hadoop/hadoop-1.0.3
+export LD_LIBRARY_PATH=$JAVA_HOME/jre/lib/amd64/server:$LD_LIBRARY_PATH
+export HADOOP_HOME=/home/claims/Desktop/thirdparty_lib/thirdparty/hadoop-2.7.1
 export PATH=$HADOOP_HOME/bin:$PATH
-export CLASSPATH=$HADOOP_HOME/lib/:$CLASSPATH
- 
-#set THERON
-export THERON_HOME=/home/claims/supports/Theron-5.01.01
- 
-#set gtest
-export GTEST_HOME=/home/claims/supports/gtest-1.7.0
- 
-#set BOOST
-export BOOST_HOME=/home/claims/supports/boost_1_53_0
- 
-#set so
-export LD_LIBRARY_PATH= $HADOOP_HOME/c++/Linux-amd64-64/lib: $BOOST_HOME/stage/lib:$JAVA_HOME/jre/lib/amd64/server:/usr/local/lib
- 
-#set claims
-export CLAIMS_HOME=/home/claims/claims/Claims/
+export CLASSPATH=`sudo $HADOOP_HOME/bin/hadoop classpath --glob`:$CLASSPATH
+export LD_LIBRARY_PATH=$HADOOP_HOME/lib/native:$LD_LIBRARY_PATH
+export BOOST_HOME=/home/claims/Desktop/thirdparty_lib/thirdparty/boost_1_53_0
+export LD_LIBRARY_PATH=$BOOST_HOME/stage/lib:$LD_LIBRARY_PATH
+export THERON_HOME=/home/claims/Desktop/thirdparty_lib/thirdparty/Theron-5.01.01
+export GTEST_HOME=/home/claims/Desktop/thirdparty_lib/thirdparty/gtest-1.7.0
+export GLOG_HOME=/home/claims/Desktop/thirdparty_lib/thirdparty/glog-0.3.3
+export CLAIMS_HOME=/home/claims/git/CLAIMS
 export PATH=$CLAIMS_HOME/install/bin/:$PATH
- 
-#set classpath
-for i in $HADOOP_HOME/*.jar
-do
-    CLASSPATH=$CLASSPATH:$i
-done
-for i in $HADOOP_HOME/lib/*.jar
-do
-     CLASSPATH=$CLASSPATH:$i
-done
-```
-
+export CAF_HOME=/home/claims/Desktop/thirdparty_lib/thirdparty/actor-framework
+export LD_LIBRARY_PATH=$CAF_HOME/build/lib:$LD_LIBRARY_PATH
+###############CLAIMS ENVIRONMENT END###############
 ### 2. config file
 ```
 #local node ip
