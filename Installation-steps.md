@@ -14,7 +14,7 @@
 
 1. Install third party library packages
 
-    (1) Download third party library packages [complete version](https://pan.baidu.com/s/1eSI7vbG) or [uncompleted version](https://pan.baidu.com/s/1nvliXYh), and put it in your home folder;
+    (1) Download third party library packages [complete version](https://pan.baidu.com/s/1eS9ea58) or [uncompleted version](https://pan.baidu.com/s/1slvQweL), and put it in your home folder;
 
      And we recommend you download complete version.(umcompleted version need to download some lib from source)
 
@@ -81,9 +81,9 @@
                                       
 5. Run and Test
  ```   
-    cd /.../CLAIMS/build/bin/
+    cd /.../CLAIMS/install
     
-    ./claimsserver -c ../../conf/config
+    ./claimsserver -c ../conf/config
     
     ./client 127.0.0.1 10000
  ``` 
@@ -96,7 +96,7 @@
 
 6. Uninstallation and Clean
  ```
-    make distclean (at /.../CLAIMS/build/)
+    make distclean (at /.../CLAIMS/install/)
 
     ./build.sh clean (at /.../CLAIMS/)
  ```
