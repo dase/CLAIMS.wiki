@@ -3,19 +3,19 @@
 
 **(if you want to save time, you can choose this method)**
 
-1. uncompress sf-1-p4.tar.gz
+1.uncompress sf-1-p4.tar.gz
 
 ```
 tar -zxvf sf-1-p4.tar.gz
 ```
 
-2. use this data directly ( fix config file in $CLAIMS/conf/config)
+2.use this data directly ( fix config file in $CLAIMS/conf/config)
 ```
-data="/home/claims/sf-1-p4/"
+data="/home/claims/../sf-1-p4/"
 ```
 **make sure "local_disk_mode=1" in config**
 
-3. run claims and input "show tables" at client to see tables are loaded successfully 
+3.run claims and input "show tables" at client to see tables are loaded successfully 
 ###Second one is do everything by yourself.
 
 1. Install the CLAIMS successfully
