@@ -7,7 +7,7 @@ you can refer to this file.
 # Source global definitions
 if [ -f /etc/bashrc ]; then
 	. /etc/bashrc
-Fi
+fi
  
 ###############CLAIMS ENVIRONMENT BEGIN###############
 CLASSPATH=
@@ -30,7 +30,9 @@ export PATH=$CLAIMS_HOME/install/bin/:$PATH
 export CAF_HOME=/home/claims/Desktop/thirdparty_lib/thirdparty/actor-framework
 export LD_LIBRARY_PATH=$CAF_HOME/build/lib:$LD_LIBRARY_PATH
 ###############CLAIMS ENVIRONMENT END###############
+```
 ### 2. config file
+
 ```
 #local node ip
 ip = "127.0.0.1";
