@@ -9,14 +9,14 @@
 
    (2) Operating System Requirement
 
-        CentOS >= 6.5
+        CentOS >= 6.5 （recommend centos 7, development mode）
         RedHat >= 6.5
 
 1. Install third party library packages
 
     (1) Download third party library packages [complete version](https://pan.baidu.com/s/1eSI7vbG) or [uncompleted version](https://pan.baidu.com/s/1nvliXYh), and put it in your home folder;
 
-     And we recommand you download complete version.(umcompleted version need to download some lib from source)
+     And we recommend you download complete version.(umcompleted version need to download some lib from source)
 
     (2) uncompression the thirdparty.tar.gz and read the README of the folder
  ```
