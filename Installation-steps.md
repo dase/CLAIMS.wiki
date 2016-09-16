@@ -13,7 +13,7 @@
 
 1. Install third party library packages
 
-    (1) Download third party library packages [complete version](https://pan.baidu.com/s/1eS9ea58) or [uncompleted version](https://pan.baidu.com/s/1slvQweL), and put it in your home folder;
+    (1) Download third party library packages [completed version](https://pan.baidu.com/s/1eS9ea58) or [uncompleted version](https://pan.baidu.com/s/1slvQweL), and put it in your home folder;
 
      And we recommend you download complete version.(umcompleted version need to download some lib from source)
 
@@ -44,6 +44,7 @@
 
  ```
     Maybe you need to add claims_home in ~/.bashrc file. if you forget enter claims_home in (3) step.
+    [click here to see recommanded config and bashrc](https://github.com/dase/CLAIMS/wiki/Configure)
  ``` 
     vi ~/.bashrc
 
@@ -86,7 +87,13 @@
     
     ./client 127.0.0.1 10000
  ``` 
-  
+  if you want to run test, please run (**Under the premise of loaded data successfully**)
+
+ ```
+    cd $CLAIMS_HOME/sbin/claims-test
+    
+    ./run-gtest.sh
+ ```
     Note: ./claimsserver -h can give you help, ./client ip port
 
 
