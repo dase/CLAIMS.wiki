@@ -1,5 +1,6 @@
 ##we provide two ways to run tpc-h in claims.
-###First one is use already loaded data by ourselves.[Click here to download data](https://pan.baidu.com/s/1skHoR7Z)
+###First one is use already loaded data by ourselves.
+[Click here to download data](https://pan.baidu.com/s/1skHoR7Z)
 
 **(if you want to save time, you can choose this method)**
 
@@ -9,7 +10,8 @@
 tar -zxvf sf-1-p4.tar.gz
 ```
 
-2.use this data directly ( fix config file in $CLAIMS/conf/config)
+2.use this data directly ( fix config file in $CLAIMS/conf/config) 
+[Click here to see recommanded configure](https://github.com/dase/CLAIMS/wiki/Configure)
 ```
 data="/home/claims/../sf-1-p4/"
 ```
