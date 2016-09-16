@@ -10,7 +10,6 @@
    (2) Operating System Requirement
 
         CentOS >= 6.5 （recommend centos 7, development mode）
-        RedHat >= 6.5
 
 1. Install third party library packages
 
