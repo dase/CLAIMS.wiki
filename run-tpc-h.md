@@ -20,6 +20,13 @@ data="/home/claims/../sf-1-p4/"
 3.run claims and input "show tables" at client to see tables are loaded successfully 
 ###Second one is do everything by yourself.
 
+4.run gtest
+```
+cd $CLAIMS_HOME/sbin/claims-test/
+
+./run-gtest.sh
+```
+
 1. Install the CLAIMS successfully
 1. Learn the DDL and DML of CLAIMS
 
