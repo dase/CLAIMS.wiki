@@ -18,7 +18,7 @@ data="/home/claims/../sf-1-p4/"
 **make sure "local_disk_mode=1" in config  and don't forget the '/' in the end of data directory**
 
 3.run claims and input "show tables" at client to see tables are loaded successfully 
-###Second one is do everything by yourself.
+
 
 4.run gtest
 ```
@@ -26,6 +26,8 @@ cd $CLAIMS_HOME/sbin/claims-test/
 
 ./run-gtest.sh
 ```
+###Second one is do everything by yourself.
+
 
 1. Install the CLAIMS successfully
 1. Learn the DDL and DML of CLAIMS
