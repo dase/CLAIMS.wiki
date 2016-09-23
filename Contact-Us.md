@@ -4,10 +4,8 @@ We are studying at East China Normal University, if you have any problem about t
 
 * Leader: Associate Profeccor [Minqi Zhou](Associate Profeccor)
 
-* Email: mqzhou@sei.ecnu.edu.cn or fzhedu@gmail.com
-    
-    
-    
+* Email: mqzhou@sei.ecnu.edu.cn or fzhedu@gmail.com    
+
 ## Team members
   
 [Aoying Zhou](http://dase.ecnu.edu.cn/index/shows/catid/14/id/131), Professor in East China Normal University, is the person in charge of this project.
