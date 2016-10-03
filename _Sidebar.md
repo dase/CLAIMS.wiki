@@ -1,5 +1,4 @@
 * [[Home]]
-* [[Overview]]
 * How to Install
     * [[Installation steps]]
     * [[Updating gcc]]
