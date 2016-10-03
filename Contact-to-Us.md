@@ -1,6 +1,6 @@
 We are studying at East China Normal University, if you have any problem about this project, please contact us.
 
-* [Institute of Data Science and engineering at ECNU](http://dase.ecnu.edu.cn/)
+* [School of Data Science and engineering at ECNU](http://dase.ecnu.edu.cn/)
 
 * Leader: Associate Profeccor [Minqi Zhou](Associate Profeccor)
 
