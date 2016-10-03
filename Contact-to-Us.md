@@ -2,7 +2,7 @@ We are studying at East China Normal University, if you have any problem about t
 
 * [School of Data Science and engineering at ECNU](http://dase.ecnu.edu.cn/)
 
-* Leader: Associate Pro. [Minqi Zhou](https://github.com/polpo1980) and Pro. [Chuliang Weng](http://chuliangweng.github.io)
+* Leader: Associate Prof. [Minqi Zhou](https://github.com/polpo1980) and Prof. [Chuliang Weng](http://chuliangweng.github.io)
 
 * Email: mqzhou@sei.ecnu.edu.cn or fzhedu@gmail.com    
 
