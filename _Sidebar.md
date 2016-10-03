@@ -17,4 +17,4 @@
     * [[Add gtest]]
     * [Doxygen file](http://dase.ecnu.edu.cn/claims/index.html)
 * [Bugs and Suggestions](https://github.com/dase/CLAIMS/issues)
-*
+* [[Contact to Us]]
