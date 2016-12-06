@@ -10,7 +10,7 @@
 
 (2) Explanation
 
-     expr_list：Specify the import data file path, you can enter **multiple file paths**, 
+     expr_list：Specify the import data file path, you can enter multiple file paths, 
      separated by commas. eg."/home/imdb/data/table1","/home/imdb/data/table2".
      
      The first column delimiter STRING specify only a character, if more than one 
@@ -32,8 +32,8 @@
 
 (2) Explanation
 
-     expr_list：Specify the import data file path, you can enter **only one file path**, 
-     separated by commas. eg."/home/imdb/data/table1".
+     expr_list：Specify the import data file path, you can enter only one file path.
+     eg."/home/imdb/data/table1".
      
      The first column delimiter STRING specify only a character, if more than one 
      character, take the first character.eg. '\t'.
