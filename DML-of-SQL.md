@@ -196,9 +196,9 @@ Just support subquery in FROM clause now.
 
 (1) Format
 
-    ` DELETE FROM table_name WHERE where_clause; `
+    DELETE FROM table_name WHERE where_clause; 
 
 (2) Example
 
-    ` DELETE FROM REGION WHERE region.name = ‘Asia’; `
+     DELETE FROM REGION WHERE region.name = ‘Asia’; 
 
