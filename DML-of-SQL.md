@@ -2,7 +2,7 @@
 
 ### 1. LOAD
 
-(This statement is used to import data from the disk)
+(This statement is used to import data from the disk，and cover old data)
 
 (1) Format
 
@@ -18,12 +18,34 @@
      
      The second column delimiter STRING specify only a character, if more than one 
      character,take the first character. eg. '\n'。
-
 (3) Example
 
 `LOAD TABLE a from "/home/imdb/table.csv" with '\t','\n';`
+
+### 2. APPEND
+
+(This statement is used to import data from the disk，append new data)
+
+(1) Format
+
+       APPEND TABLE table_name FROM expr_list with STRING, STRING;
+
+(2) Explanation
+
+     expr_list：Specify the import data file path, you can enter multiple file paths, 
+     separated by commas. eg."/home/imdb/data/table1","/home/imdb/data/table2".
+     
+     The first column delimiter STRING specify only a character, if more than one 
+     character, take the first character.eg. '\t'.
+     
+     The second column delimiter STRING specify only a character, if more than one 
+     character,take the first character. eg. '\n'。
+
+(3) Example
+
+`APPEND TABLE a from "/home/imdb/table.csv" with '\t','\n';`
     
-### 2. INSERT
+### 3. INSERT
 
 (This statement is used to insert one or more data within a particular table)
 
@@ -47,7 +69,7 @@
 
 `insert into region values(4,'Middle'),(3,'Europe'),(2,'Asia'),(1,'America'),(0,'Africa');`
 
-### 3. SELECT
+### 4. SELECT
 
 (1) Format
 
