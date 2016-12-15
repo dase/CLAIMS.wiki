@@ -5,6 +5,7 @@
 
         GCC >= 4.8 and GCC<=4.9
         clang >= 3.2
+        CMAKE >= 2.8.11
         support c++11
 
    (2) Operating System Requirement
