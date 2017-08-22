@@ -1,13 +1,13 @@
-#Add gtest
+# Add gtest
 ---
-##1. Add header files
+## 1. Add header files
 Add header files path which has test cases into "./Test/gtest_main.cpp".
 ```c++
 #include "iterator/elastic_iterator_model_test.h"
 #include "../common/test/operate_test.h"
 #include "iterator/elastic_iterator_model_test.h"
 ```
-##2. Add test case 
+## 2. Add test case 
 
 ``` c++
 TEST_F(ElasticIteratorModelTest, Scan) {
