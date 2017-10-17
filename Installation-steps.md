@@ -10,30 +10,28 @@
 
    (2) Operating System Requirement
           
-        CentOS >= 6.5 （recommend centos 7, development mode） or Fedora 23:
+        CentOS >= 6.5 （recommend centos 7, development mode）:
 
 1. Install third party library packages
 
     (1) Download third party library packages and put it in your home folder;
     
-    [Completed version for centos](https://pan.baidu.com/s/1eS9ea58) 
-    
-    [Uncompleted version for centos](https://pan.baidu.com/s/1slvQweL)
-    
-    [Completed version for fedora23](https://pan.baidu.com/s/1eR1wI0y)
+    [Completed version for centos](http://pan.baidu.com/s/1dEV5Wyd) 
 
      And we recommend you download completed version.(umcompleted version need to download some lib from source, we download all thirdparty libs for you)
 
     (2) uncompression the thirdparty.tar.gz and read the README of the folder
  ```
-     tar -xzvf thirdparty_xx.tar.gz    (xx is suffix)
+     tar -xzvf thirdparty_CENTOS7.tar.gz 
  ```
     (3) run the shell  
         Attention: Install process will ask you to write claims_home. (claims_home means the absolute path of CLAIMS folder)
  ```
     cd thirdparty
   
-    ./install
+    ./autotools
+
+    ./install.sh
 
     enter 1
  ```
